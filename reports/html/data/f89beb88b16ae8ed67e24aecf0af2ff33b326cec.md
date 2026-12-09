@@ -1,0 +1,2293 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: ui\rent-search.spec.js >> rent search in Indore, Nipania, budget 15000 @ui
+- Location: tests\ui\rent-search.spec.js:3:1
+
+# Error details
+
+```
+TimeoutError: locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder(/add more|area|locality/i).first()
+    - locator resolved to <input value="" type="text" id="keyword" autocomplete="off" class="mb-search__input" placeholder="Add more..." onkeyup="homepageAutoSuggest();" onfocus="showSearchHint(event, this); mb_hideCompactView('keyword');"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="drop-call">…</div> from <header class="mb-header">…</header> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div class="drop-call">…</div> from <header class="mb-header">…</header> subtree intercepts pointer events
+  2 × retrying click action
+      - waiting 100ms
+      - waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <a href="javascript:void(0)" class="mb-header__main__link js-menu-link">Indore</a> from <header class="mb-header">…</header> subtree intercepts pointer events
+  4 × retrying click action
+      - waiting 500ms
+      - waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="drop-call">…</div> from <header class="mb-header">…</header> subtree intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+      - waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="drop-call">…</div> from <header class="mb-header">…</header> subtree intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+      - waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <a href="javascript:void(0)" class="mb-header__main__link js-menu-link">Indore</a> from <header class="mb-header">…</header> subtree intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+      - waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <a href="javascript:void(0)" class="mb-header__main__link js-menu-link">Indore</a> from <header class="mb-header">…</header> subtree intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div class="drop-call">…</div> from <header class="mb-header">…</header> subtree intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f5e1]:
+  - banner:
+    - generic [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - link [ref=f5e6] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/?reqFrom=OA
+        - link "Indore" [ref=f5e8] [cursor=pointer]:
+          - /url: javascript:void(0)
+      - generic [ref=f5e9]:
+        - link "MB Prime" [ref=f5e11] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "Login" [ref=f5e13] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "Post Property FREE" [ref=f5e15] [cursor=pointer]:
+          - /url: https://post.magicbricks.com
+          - text: Post Property
+          - generic [ref=f5e16]: FREE
+    - list [ref=f5e19]:
+      - listitem [ref=f5e20]:
+        - link "Buy" [ref=f5e21] [cursor=pointer]:
+          - /url: javascript:void(0)
+      - listitem [ref=f5e22]:
+        - link "Rent" [active] [ref=f5e23] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - generic [ref=f5e25]:
+          - generic [ref=f5e26]:
+            - generic [ref=f5e27]: Popular Choices
+            - list [ref=f5e28]:
+              - listitem [ref=f5e29]:
+                - generic [ref=f5e30] [cursor=pointer]: Owner Properties
+              - listitem [ref=f5e31]:
+                - generic [ref=f5e32] [cursor=pointer]: Verified Properties
+              - listitem [ref=f5e33]:
+                - link "Furnished Homes" [ref=f5e34] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/furnished-flats-for-rent-in-indore-pppfr
+              - listitem [ref=f5e35]:
+                - generic [ref=f5e36] [cursor=pointer]: Bachelor Friendly Homes
+              - listitem [ref=f5e37]:
+                - generic [ref=f5e38] [cursor=pointer]: Immediately Available
+          - generic [ref=f5e39]:
+            - generic [ref=f5e40]: Property Types
+            - list [ref=f5e42]:
+              - listitem [ref=f5e43]:
+                - link "Flat for rent in Indore" [ref=f5e44] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/flats-for-rent-in-indore-pppfr
+              - listitem [ref=f5e45]:
+                - link "House for rent in Indore" [ref=f5e46] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/independent-house-for-rent-in-indore-pppfr
+              - listitem [ref=f5e47]:
+                - link "Villa for rent in Indore" [ref=f5e48] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/villa-for-rent-in-indore-pppfr
+              - listitem [ref=f5e49]:
+                - link "PG in Indore" [ref=f5e50] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/pg-in-indore-pppfr
+              - listitem [ref=f5e51]:
+                - link "Office Space in Indore" [ref=f5e52] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/office-space-for-rent-in-indore-pppfr
+              - listitem [ref=f5e53]:
+                - link "Commercial Space in Indore" [ref=f5e54] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/commercial-property-for-rent-in-indore-pppfr
+              - listitem [ref=f5e55]:
+                - link "Coliving Space in Indore" [ref=f5e56] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/coliving-spaces-in-indore-pppfr
+              - listitem [ref=f5e57]:
+                - link "Student Hostels in Indore" [ref=f5e58] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/student-hostels-in-indore-pppfr
+              - listitem [ref=f5e59]:
+                - link "Luxury PG in Indore" [ref=f5e60] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/luxury-pg-in-indore-pppfr
+          - generic [ref=f5e61]:
+            - generic [ref=f5e62]: Budget
+            - list [ref=f5e63]:
+              - listitem [ref=f5e64]:
+                - generic [ref=f5e65] [cursor=pointer]: Under ₹ 10,000
+              - listitem [ref=f5e66]:
+                - generic [ref=f5e67] [cursor=pointer]: ₹ 10,000 - ₹ 15,000
+              - listitem [ref=f5e68]:
+                - generic [ref=f5e69] [cursor=pointer]: ₹ 15,000 - ₹ 25,000
+              - listitem [ref=f5e70]:
+                - generic [ref=f5e71] [cursor=pointer]: Above ₹ 25,000
+          - generic [ref=f5e72]:
+            - generic [ref=f5e73]: Explore
+            - list [ref=f5e74]:
+              - listitem [ref=f5e75]:
+                - generic [ref=f5e76] [cursor=pointer]: Localities
+              - listitem [ref=f5e77]:
+                - generic [ref=f5e78] [cursor=pointer]: Buy Vs Rent
+              - listitem [ref=f5e79]:
+                - generic [ref=f5e80] [cursor=pointer]: Find an Agent
+              - listitem [ref=f5e81]:
+                - link "Share Requirement" [ref=f5e82] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/property-requirement-to-buy-rent/residential-commercial
+      - listitem [ref=f5e83]:
+        - link "Sell" [ref=f5e84] [cursor=pointer]:
+          - /url: javascript:void(0)
+      - listitem [ref=f5e85]:
+        - link "Home Loans" [ref=f5e86] [cursor=pointer]:
+          - /url: javascript:void(0)
+      - listitem [ref=f5e87]:
+        - link "Home Interiors" [ref=f5e88] [cursor=pointer]:
+          - /url: javascript:void(0)
+      - listitem [ref=f5e89]:
+        - link "MB Advice NEW" [ref=f5e90] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - text: MB Advice
+          - generic [ref=f5e91]: NEW
+      - listitem [ref=f5e92]:
+        - link "Help" [ref=f5e93] [cursor=pointer]:
+          - /url: javascript:void(0)
+  - generic [ref=f5e96]:
+    - generic [ref=f5e97]:
+      - generic [ref=f5e98]:
+        - text: Start your
+        - paragraph [ref=f5e99]: "#PataBadloLifeBadlo Journey"
+      - generic [ref=f5e100]:
+        - generic [ref=f5e101] [cursor=pointer]: Buy
+        - generic [ref=f5e102] [cursor=pointer]: Rent
+        - link "New Projects" [ref=f5e103] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/new-projects-Indore
+        - generic [ref=f5e108] [cursor=pointer]: PG
+        - generic [ref=f5e109] [cursor=pointer]: Plot
+        - generic [ref=f5e110] [cursor=pointer]: Commercial
+        - link "Post Free Property Ad" [ref=f5e111] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/ownerdashboard/owners-home?postproperty=start&ramId=&tStmp=
+      - generic [ref=f5e113]:
+        - generic [ref=f5e115]:
+          - generic [ref=f5e116]: Indore
+          - textbox "Add more..." [ref=f5e118]
+        - generic [ref=f5e119]:
+          - generic [ref=f5e120] [cursor=pointer]:
+            - generic [ref=f5e121]: Flat
+            - text: "+1"
+          - generic: or
+        - generic [ref=f5e122]: Budget
+        - generic [ref=f5e124] [cursor=pointer]: Search
+    - generic [ref=f5e130] [cursor=pointer]:
+      - generic:
+        - img "Pata Badlo Life Badlo Video" [ref=f5e132]
+        - link [ref=f5e133]:
+          - /url: https://property.magicbricks.com/microsite/lp/patabadlolifebadlo/?inc=pblb_web_homepage_searchbarright_top
+          - img "Pata Badlo Life Badlo Link" [ref=f5e134]
+      - link [ref=f5e136]:
+        - /url: https://www.magicbricks.com/new-projects-Indore?inc=buy-hp-prella_campaign
+  - generic [ref=f5e142]:
+    - generic [ref=f5e143]:
+      - generic [ref=f5e147]:
+        - generic [ref=f5e149]:
+          - text: We've got
+          - heading "properties in Indore" [level=1] [ref=f5e150]
+          - text: for everyone
+        - generic [ref=f5e153]:
+          - button "Next slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e155]:
+            - group "1 / 4" [ref=f5e156]:
+              - link "3711 Owner Properties Explore" [ref=f5e158] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/owner-property-for-sale-in-indore-pppfs
+                - generic [ref=f5e160]:
+                  - generic [ref=f5e161]:
+                    - generic [ref=f5e162]: "3711"
+                    - text: Owner Properties
+                  - generic [ref=f5e163]: Explore
+            - group "2 / 4" [ref=f5e164]:
+              - link "107 Projects Explore" [ref=f5e166] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/Real-estate-projects-Search/ALL-RESIDENTIAL-new-project-Indore
+                - generic [ref=f5e168]:
+                  - generic [ref=f5e169]:
+                    - generic [ref=f5e170]: "107"
+                    - text: Projects
+                  - generic [ref=f5e171]: Explore
+            - group "3 / 4" [ref=f5e172]:
+              - link [ref=f5e175] [cursor=pointer]:
+                - /url: https://property.magicbricks.com/microsite/lp/patabadlolifebadlo/?inc=pblb_web_homepage_propertyforeveryone_top
+            - group "4 / 4" [ref=f5e177]:
+              - link "842 Budget Homes Explore" [ref=f5e179] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/low-budget-flats-for-sale-in-indore-pppfs
+                - generic [ref=f5e181]:
+                  - generic [ref=f5e182]:
+                    - generic [ref=f5e183]: "842"
+                    - text: Budget Homes
+                  - generic [ref=f5e184]: Explore
+      - generic [ref=f5e187]:
+        - generic [ref=f5e188]:
+          - heading "Featured Projects" [level=4] [ref=f5e189]
+          - link "See all Projects" [ref=f5e190] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=f5e193]:
+          - button "Next slide" [ref=f5e194] [cursor=pointer]:
+            - link [ref=f5e195]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e197]:
+            - group "1 / 4" [ref=f5e198]:
+              - link "Casa Greens Prima Casa Greens Prima by Sunil Agrawal & Associates Talawali Chanda, Indore Marketed by Sunil Agrawal & Associates 3 BHK Villas ₹ 1.19 Cr onwards View Details" [ref=f5e200] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/casa-greens-prima-talawali-chanda-indore-pdpid-4d4235333730343539/prjDtId-4d4231303037333839&campaignCode=OLI-1006475
+                - img "Casa Greens Prima" [ref=f5e202]
+                - generic [ref=f5e203]:
+                  - generic [ref=f5e206]:
+                    - generic [ref=f5e207]: Casa Greens Prima
+                    - generic [ref=f5e208]: by Sunil Agrawal & Associates
+                    - generic [ref=f5e209]: Talawali Chanda, Indore
+                    - generic [ref=f5e210]: Marketed by Sunil Agrawal & Associates
+                  - generic [ref=f5e211]:
+                    - generic [ref=f5e212]: 3 BHK Villas
+                    - generic [ref=f5e213]: ₹ 1.19 Cr onwards
+                  - generic [ref=f5e214]: View Details
+            - group "2 / 4" [ref=f5e216]:
+              - link "Shekhar Global Shekhar Global by Shekhar Construction Nipania, Indore Marketed by Shekhar Construction 3, 4 BHK Flats & Shops ₹ 1.39 Cr onwards View Details" [ref=f5e218] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/shekhar-global-nipania-indore-pdpid-4d4235343531333839/prjDtId-4d4231313637383937&campaignCode=OLI-1005650
+                - img "Shekhar Global" [ref=f5e220]
+                - generic [ref=f5e221]:
+                  - generic [ref=f5e224]:
+                    - generic [ref=f5e225]: Shekhar Global
+                    - generic [ref=f5e226]: by Shekhar Construction
+                    - generic [ref=f5e227]: Nipania, Indore
+                    - generic [ref=f5e228]: Marketed by Shekhar Construction
+                  - generic [ref=f5e229]:
+                    - generic [ref=f5e230]: 3, 4 BHK Flats & Shops
+                    - generic [ref=f5e231]: ₹ 1.39 Cr onwards
+                  - generic [ref=f5e232]: View Details
+            - group "3 / 4" [ref=f5e234]:
+              - link "Emerald Riviera Emerald Riviera by Emerald Developers Mayakhedi, Indore Marketed by Emerald Developers Residential Plots ₹ 1.35 Cr onwards View Details" [ref=f5e236] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/emerald-riviera-mayakhedi-indore-pdpid-4d4235343535333935/prjDtId-4d4231313038373237&campaignCode=OLI-991575
+                - img "Emerald Riviera" [ref=f5e238]
+                - generic [ref=f5e239]:
+                  - generic [ref=f5e242]:
+                    - generic [ref=f5e243]: Emerald Riviera
+                    - generic [ref=f5e244]: by Emerald Developers
+                    - generic [ref=f5e245]: Mayakhedi, Indore
+                    - generic [ref=f5e246]: Marketed by Emerald Developers
+                  - generic [ref=f5e247]:
+                    - generic [ref=f5e248]: Residential Plots
+                    - generic [ref=f5e249]: ₹ 1.35 Cr onwards
+                  - generic [ref=f5e250]: View Details
+            - group "4 / 4" [ref=f5e252]:
+              - link "JMG Landmark Greens Landmark Greens by JMG Group Rau Pithampur Road Marketed by JMG Group Residential Plots ₹ 38.4 Lac onwards View Details" [ref=f5e254] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/landmark-greens-rau-indore-pdpid-4d4235343438333335/prjDtId-4d4231303239313839&campaignCode=OLI-981247
+                - img "JMG Landmark Greens" [ref=f5e256]
+                - generic [ref=f5e257]:
+                  - generic [ref=f5e260]:
+                    - generic [ref=f5e261]: Landmark Greens
+                    - generic [ref=f5e262]: by JMG Group
+                    - generic [ref=f5e263]: Rau Pithampur Road
+                    - generic [ref=f5e264]: Marketed by JMG Group
+                  - generic [ref=f5e265]:
+                    - generic [ref=f5e266]: Residential Plots
+                    - generic [ref=f5e267]: ₹ 38.4 Lac onwards
+                  - generic [ref=f5e268]: View Details
+      - generic [ref=f5e272]:
+        - generic [ref=f5e273]:
+          - generic [ref=f5e274]: Popular Owner Properties
+          - link "See all Properties" [ref=f5e275] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=f5e278]:
+          - button "Next slide" [ref=f5e279] [cursor=pointer]:
+            - link [ref=f5e280]:
+              - /url: javascript:void(0);
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0);
+          - generic [ref=f5e282]:
+            - group "1 / 8" [ref=f5e283]:
+              - link "1 2 BHK Flat ₹50 Lac 1060 sqft Swasthya Nagar, Indore Ready to Move View Details" [ref=f5e285] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e286]: "1"
+                - generic [ref=f5e288]:
+                  - generic [ref=f5e289]: 2 BHK Flat
+                  - generic [ref=f5e290]: ₹50 Lac 1060 sqft
+                  - generic [ref=f5e291]: Swasthya Nagar, Indore
+                  - generic [ref=f5e292]: Ready to Move
+                  - generic [ref=f5e293]: View Details
+            - group "2 / 8" [ref=f5e295]:
+              - link "11 2 BHK Flat ₹85 Lac 1174 sqft Bicholi Mardana, Indore Ready to Move View Details" [ref=f5e297] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e298]: "11"
+                - generic [ref=f5e300]:
+                  - generic [ref=f5e301]: 2 BHK Flat
+                  - generic [ref=f5e302]: ₹85 Lac 1174 sqft
+                  - generic [ref=f5e303]: Bicholi Mardana, Indore
+                  - generic [ref=f5e304]: Ready to Move
+                  - generic [ref=f5e305]: View Details
+            - group "3 / 8" [ref=f5e307]:
+              - link "15 2 BHK Flat ₹55 Lac 1188 sqft Rau, Indore Ready to Move View Details" [ref=f5e309] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e310]: "15"
+                - generic [ref=f5e312]:
+                  - generic [ref=f5e313]: 2 BHK Flat
+                  - generic [ref=f5e314]: ₹55 Lac 1188 sqft
+                  - generic [ref=f5e315]: Rau, Indore
+                  - generic [ref=f5e316]: Ready to Move
+                  - generic [ref=f5e317]: View Details
+            - group "4 / 8" [ref=f5e319]:
+              - link "11 2 BHK Flat ₹35 Lac 735 sqft Dream City, Indore Ready to Move View Details" [ref=f5e321] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e322]: "11"
+                - generic [ref=f5e324]:
+                  - generic [ref=f5e325]: 2 BHK Flat
+                  - generic [ref=f5e326]: ₹35 Lac 735 sqft
+                  - generic [ref=f5e327]: Dream City, Indore
+                  - generic [ref=f5e328]: Ready to Move
+                  - generic [ref=f5e329]: View Details
+            - group "5 / 8" [ref=f5e331]:
+              - link "9 3 BHK Flat ₹2.40 Cr 2796 sqft Scheme No 140, Indore Ready to Move View Details" [ref=f5e333] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e334]: "9"
+                - generic [ref=f5e336]:
+                  - generic [ref=f5e337]: 3 BHK Flat
+                  - generic [ref=f5e338]: ₹2.40 Cr 2796 sqft
+                  - generic [ref=f5e339]: Scheme No 140, Indore
+                  - generic [ref=f5e340]: Ready to Move
+                  - generic [ref=f5e341]: View Details
+            - group "6 / 8" [ref=f5e343]:
+              - link "10 2 BHK Flat ₹75 Lac 1175 sqft Niranjanpur, Indore Ready to Move View Details" [ref=f5e345] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e346]: "10"
+                - generic [ref=f5e348]:
+                  - generic [ref=f5e349]: 2 BHK Flat
+                  - generic [ref=f5e350]: ₹75 Lac 1175 sqft
+                  - generic [ref=f5e351]: Niranjanpur, Indore
+                  - generic [ref=f5e352]: Ready to Move
+                  - generic [ref=f5e353]: View Details
+            - group "7 / 8" [ref=f5e355]:
+              - link "16 3 BHK Flat ₹60 Lac 1552 sqft Chhota Bangarda, Indore Ready to Move View Details" [ref=f5e357] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e358]: "16"
+                - generic [ref=f5e360]:
+                  - generic [ref=f5e361]: 3 BHK Flat
+                  - generic [ref=f5e362]: ₹60 Lac 1552 sqft
+                  - generic [ref=f5e363]: Chhota Bangarda, Indore
+                  - generic [ref=f5e364]: Ready to Move
+                  - generic [ref=f5e365]: View Details
+            - group "8 / 8" [ref=f5e367]:
+              - link "2 3 BHK Flat ₹1.15 Cr 1648 sqft New Palasiya, Indore Ready to Move View Details" [ref=f5e369] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e370]: "2"
+                - generic [ref=f5e372]:
+                  - generic [ref=f5e373]: 3 BHK Flat
+                  - generic [ref=f5e374]: ₹1.15 Cr 1648 sqft
+                  - generic [ref=f5e375]: New Palasiya, Indore
+                  - generic [ref=f5e376]: Ready to Move
+                  - generic [ref=f5e377]: View Details
+      - generic [ref=f5e381]:
+        - generic [ref=f5e382]:
+          - generic [ref=f5e383]: MB Preferred Agents in Indore
+          - link "See all" [ref=f5e384] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=f5e387]:
+          - button "Next slide" [ref=f5e388] [cursor=pointer]:
+            - link [ref=f5e389]:
+              - /url: javascript:void(0);
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0);
+          - generic [ref=f5e391]:
+            - group "1 / 7" [ref=f5e392]:
+              - 'link "MB Preferred Nikhar Khadayate O P Khadayate & Associates Operating Since 2011 Buyers Served 500+ 20 Properties for Sale Operates in: Indore Bypass Road, Jhalariya, Kanadia, Mayakhedi, Bicholi Mardana, AB Road, Sula Khedi, Manglia Sale Price Range - ₹50 Lacs - 4.80 Cr View Details View Properties" [ref=f5e394] [cursor=pointer]':
+                - /url: javascript:void(0);
+                - generic [ref=f5e395]:
+                  - generic [ref=f5e399]:
+                    - generic [ref=f5e400]: MB Preferred
+                    - generic [ref=f5e401]: Nikhar Khadayate
+                  - generic [ref=f5e405]:
+                    - text: O P Khadayate & Associates
+                    - generic [ref=f5e406]:
+                      - generic [ref=f5e407]:
+                        - text: Operating Since
+                        - generic [ref=f5e408]: "2011"
+                      - generic [ref=f5e409]:
+                        - text: Buyers Served
+                        - generic [ref=f5e410]: 500+
+                  - generic [ref=f5e413]:
+                    - generic [ref=f5e414]: "20"
+                    - text: Properties for Sale
+                  - generic [ref=f5e415]:
+                    - generic [ref=f5e416]: "Operates in: Indore Bypass Road, Jhalariya, Kanadia, Mayakhedi, Bicholi Mardana, AB Road, Sula Khedi, Manglia"
+                    - generic [ref=f5e419]:
+                      - text: Sale Price Range -
+                      - generic [ref=f5e420]: ₹50 Lacs - 4.80 Cr
+                    - generic [ref=f5e421]:
+                      - generic [ref=f5e422]: View Details
+                      - generic [ref=f5e423]: View Properties
+            - group "2 / 7" [ref=f5e424]:
+              - 'link "MB Preferred Yogesh Chauhan Sanyog Realty Operating Since 2014 Buyers Served 1000+ 45 Properties for Sale Operates in: AB Road, Mayakhedi, Omaxe City 1, Nipania, Indore Bypass Road, Kanadia Main Road, Arandia, Jhalariya, Balya Kheda, Talawali Chanda, Sula Khedi, Super Corridor, Manglaya Sadak, Nihalpur Mundi, Panod, Khandwa Road, Manglia Bypass Sale Price Range - ₹28 Lacs - 1.87 Cr View Details View Properties" [ref=f5e426] [cursor=pointer]':
+                - /url: javascript:void(0);
+                - generic [ref=f5e427]:
+                  - generic [ref=f5e431]:
+                    - generic [ref=f5e432]: MB Preferred
+                    - generic [ref=f5e433]: Yogesh Chauhan
+                  - generic [ref=f5e437]:
+                    - text: Sanyog Realty
+                    - generic [ref=f5e438]:
+                      - generic [ref=f5e439]:
+                        - text: Operating Since
+                        - generic [ref=f5e440]: "2014"
+                      - generic [ref=f5e441]:
+                        - text: Buyers Served
+                        - generic [ref=f5e442]: 1000+
+                  - generic [ref=f5e445]:
+                    - generic [ref=f5e446]: "45"
+                    - text: Properties for Sale
+                  - generic [ref=f5e447]:
+                    - generic [ref=f5e448]: "Operates in: AB Road, Mayakhedi, Omaxe City 1, Nipania, Indore Bypass Road, Kanadia Main Road, Arandia, Jhalariya, Balya Kheda, Talawali Chanda, Sula Khedi, Super Corridor, Manglaya Sadak, Nihalpur Mundi, Panod, Khandwa Road, Manglia Bypass"
+                    - generic [ref=f5e451]:
+                      - text: Sale Price Range -
+                      - generic [ref=f5e452]: ₹28 Lacs - 1.87 Cr
+                    - generic [ref=f5e453]:
+                      - generic [ref=f5e454]: View Details
+                      - generic [ref=f5e455]: View Properties
+            - group "3 / 7" [ref=f5e456]:
+              - 'link "MB Preferred Anil Katariya Shree Katariya & Associates Operating Since 2010 Buyers Served 2000+ 228 Properties for Sale Operates in: Rau, Super Corridor, Rau Pithampur Road, Dhar Road, Bicholi Mardana, Pitampur Inds Area, Pitampur, Bicholi Hapsi, Kanadia, Rangwasa, Rau Road, Indore Bypass Road, Kalani Nagar, Chhota Bangarda, Silicon City, Airport Road, Scheme No 140, CAT Road Sale Price Range - ₹13.7 Lacs - 2.93 Cr View Details View Properties" [ref=f5e458] [cursor=pointer]':
+                - /url: javascript:void(0);
+                - generic [ref=f5e459]:
+                  - generic [ref=f5e463]:
+                    - generic [ref=f5e464]: MB Preferred
+                    - generic [ref=f5e465]: Anil Katariya
+                  - generic [ref=f5e469]:
+                    - text: Shree Katariya & Associates
+                    - generic [ref=f5e470]:
+                      - generic [ref=f5e471]:
+                        - text: Operating Since
+                        - generic [ref=f5e472]: "2010"
+                      - generic [ref=f5e473]:
+                        - text: Buyers Served
+                        - generic [ref=f5e474]: 2000+
+                  - generic [ref=f5e477]:
+                    - generic [ref=f5e478]: "228"
+                    - text: Properties for Sale
+                  - generic [ref=f5e479]:
+                    - generic [ref=f5e480]: "Operates in: Rau, Super Corridor, Rau Pithampur Road, Dhar Road, Bicholi Mardana, Pitampur Inds Area, Pitampur, Bicholi Hapsi, Kanadia, Rangwasa, Rau Road, Indore Bypass Road, Kalani Nagar, Chhota Bangarda, Silicon City, Airport Road, Scheme No 140, CAT Road"
+                    - generic [ref=f5e483]:
+                      - text: Sale Price Range -
+                      - generic [ref=f5e484]: ₹13.7 Lacs - 2.93 Cr
+                    - generic [ref=f5e485]:
+                      - generic [ref=f5e486]: View Details
+                      - generic [ref=f5e487]: View Properties
+            - group "4 / 7" [ref=f5e488]:
+              - 'link "MB Preferred Namasthetu Infra Namasthetu Infra & Developers Pvt. Ltd Operating Since 2009 Buyers Served 10500+ 255 Properties for Sale Operates in: Ujjain Indore Road, MR 10, Nipania, Talawali Chanda, Jhalariya, Bicholi Mardana, Apollo DB City, Omaxe City 1, Mayakhedi, Mahalaxmi Nagar, MR 11, AB Road, Sula Khedi, Eastern Ring Road, Airport Road Sale Price Range - ₹30.3 Lacs - 1950 Cr View Details View Properties" [ref=f5e490] [cursor=pointer]':
+                - /url: javascript:void(0);
+                - generic [ref=f5e491]:
+                  - generic [ref=f5e495]:
+                    - generic [ref=f5e496]: MB Preferred
+                    - generic [ref=f5e497]: Namasthetu Infra
+                  - generic [ref=f5e501]:
+                    - text: Namasthetu Infra & Developers Pvt. Ltd
+                    - generic [ref=f5e502]:
+                      - generic [ref=f5e503]:
+                        - text: Operating Since
+                        - generic [ref=f5e504]: "2009"
+                      - generic [ref=f5e505]:
+                        - text: Buyers Served
+                        - generic [ref=f5e506]: 10500+
+                  - generic [ref=f5e509]:
+                    - generic [ref=f5e510]: "255"
+                    - text: Properties for Sale
+                  - generic [ref=f5e511]:
+                    - generic [ref=f5e512]: "Operates in: Ujjain Indore Road, MR 10, Nipania, Talawali Chanda, Jhalariya, Bicholi Mardana, Apollo DB City, Omaxe City 1, Mayakhedi, Mahalaxmi Nagar, MR 11, AB Road, Sula Khedi, Eastern Ring Road, Airport Road"
+                    - generic [ref=f5e515]:
+                      - text: Sale Price Range -
+                      - generic [ref=f5e516]: ₹30.3 Lacs - 1950 Cr
+                    - generic [ref=f5e517]:
+                      - generic [ref=f5e518]: View Details
+                      - generic [ref=f5e519]: View Properties
+            - group "5 / 7" [ref=f5e520]:
+              - 'link "MB Preferred Ashish Kaul Realspace Group Operating Since 2010 Buyers Served 100+ 43 Properties for Sale 3 Properties for Rent Operates in: Vijay Nagar, MR 10, Scheme No 78, Kanadia, Nipania, Mahalaxmi Nagar, Scheme No 140, AB Road, Manorama Ganj Sale Price Range - ₹24.4 Lacs - 4 Cr Rent Price Range - ₹25,000 - 32,000 View Details View Properties" [ref=f5e522] [cursor=pointer]':
+                - /url: javascript:void(0);
+                - generic [ref=f5e523]:
+                  - generic [ref=f5e527]:
+                    - generic [ref=f5e528]: MB Preferred
+                    - generic [ref=f5e529]: Ashish Kaul
+                  - generic [ref=f5e533]:
+                    - text: Realspace Group
+                    - generic [ref=f5e534]:
+                      - generic [ref=f5e535]:
+                        - text: Operating Since
+                        - generic [ref=f5e536]: "2010"
+                      - generic [ref=f5e537]:
+                        - text: Buyers Served
+                        - generic [ref=f5e538]: 100+
+                  - generic [ref=f5e540]:
+                    - generic [ref=f5e541]:
+                      - generic [ref=f5e542]: "43"
+                      - text: Properties for Sale
+                    - generic [ref=f5e543]:
+                      - generic [ref=f5e544]: "3"
+                      - text: Properties for Rent
+                  - generic [ref=f5e545]:
+                    - generic [ref=f5e546]: "Operates in: Vijay Nagar, MR 10, Scheme No 78, Kanadia, Nipania, Mahalaxmi Nagar, Scheme No 140, AB Road, Manorama Ganj"
+                    - generic [ref=f5e548]:
+                      - generic [ref=f5e549]:
+                        - text: Sale Price Range -
+                        - generic [ref=f5e550]: ₹24.4 Lacs - 4 Cr
+                      - generic [ref=f5e551]:
+                        - text: Rent Price Range -
+                        - generic [ref=f5e552]: ₹25,000 - 32,000
+                    - generic [ref=f5e553]:
+                      - generic [ref=f5e554]: View Details
+                      - generic [ref=f5e555]: View Properties
+            - group "6 / 7" [ref=f5e556]:
+              - 'link "MB Preferred Rupa Biswas DBR Pvt Ltd Operating Since 2008 Buyers Served 1500+ 42 Properties for Sale 1 Properties for Rent Operates in: Omaxe City 1, Indore Bypass Road, Nipania, Dewas Naka, Mayakhedi, Talawali Chanda, Arandia, MR 11, Super Corridor, Manglaya Sadak, Jhalariya Sale Price Range - ₹25.6 Lacs - 3.50 Cr Rent Price Range - ₹70,000 - 70,000 View Details View Properties" [ref=f5e558] [cursor=pointer]':
+                - /url: javascript:void(0);
+                - generic [ref=f5e559]:
+                  - generic [ref=f5e563]:
+                    - generic [ref=f5e564]: MB Preferred
+                    - generic [ref=f5e565]: Rupa Biswas
+                  - generic [ref=f5e569]:
+                    - text: DBR Pvt Ltd
+                    - generic [ref=f5e570]:
+                      - generic [ref=f5e571]:
+                        - text: Operating Since
+                        - generic [ref=f5e572]: "2008"
+                      - generic [ref=f5e573]:
+                        - text: Buyers Served
+                        - generic [ref=f5e574]: 1500+
+                  - generic [ref=f5e576]:
+                    - generic [ref=f5e577]:
+                      - generic [ref=f5e578]: "42"
+                      - text: Properties for Sale
+                    - generic [ref=f5e579]:
+                      - generic [ref=f5e580]: "1"
+                      - text: Properties for Rent
+                  - generic [ref=f5e581]:
+                    - generic [ref=f5e582]: "Operates in: Omaxe City 1, Indore Bypass Road, Nipania, Dewas Naka, Mayakhedi, Talawali Chanda, Arandia, MR 11, Super Corridor, Manglaya Sadak, Jhalariya"
+                    - generic [ref=f5e584]:
+                      - generic [ref=f5e585]:
+                        - text: Sale Price Range -
+                        - generic [ref=f5e586]: ₹25.6 Lacs - 3.50 Cr
+                      - generic [ref=f5e587]:
+                        - text: Rent Price Range -
+                        - generic [ref=f5e588]: ₹70,000 - 70,000
+                    - generic [ref=f5e589]:
+                      - generic [ref=f5e590]: View Details
+                      - generic [ref=f5e591]: View Properties
+            - group "7 / 7" [ref=f5e592]:
+              - link "MB Preferred Prabhat Chaorasiya Prabhat & Associates Operating Since 2013 Buyers Served 500+ View Details View Properties" [ref=f5e594] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e595]:
+                  - generic [ref=f5e599]:
+                    - generic [ref=f5e600]: MB Preferred
+                    - generic [ref=f5e601]: Prabhat Chaorasiya
+                  - generic [ref=f5e605]:
+                    - text: Prabhat & Associates
+                    - generic [ref=f5e606]:
+                      - generic [ref=f5e607]:
+                        - text: Operating Since
+                        - generic [ref=f5e608]: "2013"
+                      - generic [ref=f5e609]:
+                        - text: Buyers Served
+                        - generic [ref=f5e610]: 500+
+                  - generic [ref=f5e613]:
+                    - generic [ref=f5e614]: View Details
+                    - generic [ref=f5e615]: View Properties
+      - generic [ref=f5e620] [cursor=pointer]:
+        - generic [ref=f5e622]: Compare Home Loan Offers from 40+ Banks
+        - generic [ref=f5e623]:
+          - generic [ref=f5e624]: Rates starting from 7%
+          - generic [ref=f5e625]: 0%* Processing Fee
+        - generic [ref=f5e626]:
+          - generic [ref=f5e627]: Our Banking Partners
+          - generic [ref=f5e629]:
+            - button "Next slide" [ref=f5e630]:
+              - link [ref=f5e631]:
+                - /url: javascript:void(0)
+            - button "Previous slide" [disabled]:
+              - link [disabled]:
+                - /url: javascript:void(0)
+            - generic [ref=f5e633]:
+              - group "1 / 24" [ref=f5e634]:
+                - generic [ref=f5e635]:
+                  - img "SBI" [ref=f5e636]
+                  - generic [ref=f5e637]: Starts at 7.25%
+              - group "2 / 24" [ref=f5e638]:
+                - generic [ref=f5e639]:
+                  - img "Canara Bank" [ref=f5e640]
+                  - generic [ref=f5e641]: Starts at 7.15%
+              - group "3 / 24" [ref=f5e642]:
+                - generic [ref=f5e643]:
+                  - img "Bank of Baroda" [ref=f5e644]
+                  - generic [ref=f5e645]: Starts at 7.2%
+              - group "4 / 24" [ref=f5e646]:
+                - generic [ref=f5e647]:
+                  - img "Bank of India" [ref=f5e648]
+                  - generic [ref=f5e649]: Starts at 7.1%
+              - group "5 / 24" [ref=f5e650]:
+                - generic [ref=f5e651]:
+                  - img "ICICI Bank" [ref=f5e652]
+                  - generic [ref=f5e653]: Starts at 7.35%
+              - group "6 / 24" [ref=f5e654]:
+                - generic [ref=f5e655]:
+                  - img "HDFC Bank" [ref=f5e656]
+                  - generic [ref=f5e657]: Starts at 7.25%
+              - group "7 / 24" [ref=f5e658]:
+                - generic [ref=f5e659]:
+                  - img "Bajaj Housing Finance" [ref=f5e660]
+                  - generic [ref=f5e661]: Starts at 7.15%
+              - group "8 / 24" [ref=f5e662]:
+                - generic [ref=f5e663]:
+                  - img "L&T Housing Finance" [ref=f5e664]
+                  - generic [ref=f5e665]: Starts at 7.8%
+              - group "9 / 24" [ref=f5e666]:
+                - generic [ref=f5e667]:
+                  - img "SBI" [ref=f5e668]
+                  - generic [ref=f5e669]: Starts at 7.25%
+              - group "10 / 24" [ref=f5e670]:
+                - generic [ref=f5e671]:
+                  - img "Canara Bank" [ref=f5e672]
+                  - generic [ref=f5e673]: Starts at 7.15%
+              - group "11 / 24" [ref=f5e674]:
+                - generic [ref=f5e675]:
+                  - img "Bank of Baroda" [ref=f5e676]
+                  - generic [ref=f5e677]: Starts at 7.2%
+              - group "12 / 24" [ref=f5e678]:
+                - generic [ref=f5e679]:
+                  - img "Bank of India" [ref=f5e680]
+                  - generic [ref=f5e681]: Starts at 7.1%
+              - group "13 / 24" [ref=f5e682]:
+                - generic [ref=f5e683]:
+                  - img "ICICI Bank" [ref=f5e684]
+                  - generic [ref=f5e685]: Starts at 7.35%
+              - group "14 / 24" [ref=f5e686]:
+                - generic [ref=f5e687]:
+                  - img "HDFC Bank" [ref=f5e688]
+                  - generic [ref=f5e689]: Starts at 7.25%
+              - group "15 / 24" [ref=f5e690]:
+                - generic [ref=f5e691]:
+                  - img "Bajaj Housing Finance" [ref=f5e692]
+                  - generic [ref=f5e693]: Starts at 7.15%
+              - group "16 / 24" [ref=f5e694]:
+                - generic [ref=f5e695]:
+                  - img "L&T Housing Finance" [ref=f5e696]
+                  - generic [ref=f5e697]: Starts at 7.8%
+              - group "17 / 24" [ref=f5e698]:
+                - generic [ref=f5e699]:
+                  - img "SBI" [ref=f5e700]
+                  - generic [ref=f5e701]: Starts at 7.25%
+              - group "18 / 24" [ref=f5e702]:
+                - generic [ref=f5e703]:
+                  - img "Canara Bank" [ref=f5e704]
+                  - generic [ref=f5e705]: Starts at 7.15%
+              - group "19 / 24" [ref=f5e706]:
+                - generic [ref=f5e707]:
+                  - img "Bank of Baroda" [ref=f5e708]
+                  - generic [ref=f5e709]: Starts at 7.2%
+              - group "20 / 24" [ref=f5e710]:
+                - generic [ref=f5e711]:
+                  - img "Bank of India" [ref=f5e712]
+                  - generic [ref=f5e713]: Starts at 7.1%
+              - group "21 / 24" [ref=f5e714]:
+                - generic [ref=f5e715]:
+                  - img "ICICI Bank" [ref=f5e716]
+                  - generic [ref=f5e717]: Starts at 7.35%
+              - group "22 / 24" [ref=f5e718]:
+                - generic [ref=f5e719]:
+                  - img "HDFC Bank" [ref=f5e720]
+                  - generic [ref=f5e721]: Starts at 7.25%
+              - group "23 / 24" [ref=f5e722]:
+                - generic [ref=f5e723]:
+                  - img "Bajaj Housing Finance" [ref=f5e724]
+                  - generic [ref=f5e725]: Starts at 7.15%
+              - group "24 / 24" [ref=f5e726]:
+                - generic [ref=f5e727]:
+                  - img "L&T Housing Finance" [ref=f5e728]
+                  - generic [ref=f5e729]: Starts at 7.8%
+        - generic [ref=f5e730]:
+          - generic [ref=f5e731]: Explore Bank Offers
+          - generic [ref=f5e732]: Check Your Eligibility
+      - generic [ref=f5e738]:
+        - generic [ref=f5e739]: Transform your Home with
+        - generic [ref=f5e742]:
+          - generic [ref=f5e743]:
+            - generic [ref=f5e744]: Why choose us?
+            - list [ref=f5e745]:
+              - listitem [ref=f5e746]:
+                - text: Compare & choose from
+                - generic [ref=f5e747]: 300+ top verified interior brands
+              - listitem [ref=f5e748]: Calculate your interiors cost instantly with our advanced estimator
+          - generic [ref=f5e749]:
+            - generic [ref=f5e750]: Save upto 40%
+            - generic [ref=f5e752]:
+              - generic [ref=f5e753]: Top Brands
+              - generic [ref=f5e755]:
+                - generic:
+                  - link:
+                    - /url: javascript:void(0)
+                - generic:
+                  - link:
+                    - /url: javascript:void(0)
+                - generic [ref=f5e757]:
+                  - group "1 / 54" [ref=f5e758]:
+                    - img "Decotales" [ref=f5e760]
+                  - group "2 / 54" [ref=f5e761]:
+                    - img "Homzinterio" [ref=f5e763]
+                  - group "3 / 54" [ref=f5e764]:
+                    - img "Spacemaker" [ref=f5e766]
+                  - group "4 / 54" [ref=f5e767]:
+                    - img "Yoho" [ref=f5e769]
+                  - group "5 / 54" [ref=f5e770]:
+                    - img "Bonito" [ref=f5e772]
+                  - group "6 / 54" [ref=f5e773]:
+                    - img "Homelane" [ref=f5e775]
+                  - group "7 / 54" [ref=f5e776]:
+                    - img "Chattels" [ref=f5e778]
+                  - group "8 / 54" [ref=f5e779]:
+                    - img "Indo Interiors" [ref=f5e781]
+                  - group "9 / 54" [ref=f5e782]:
+                    - img "DreamDots" [ref=f5e784]
+                  - group "10 / 54" [ref=f5e785]:
+                    - img "Furdo" [ref=f5e787]
+                  - group "11 / 54" [ref=f5e788]:
+                    - img "Livspace" [ref=f5e790]
+                  - group "12 / 54" [ref=f5e791]:
+                    - img "Livin" [ref=f5e793]
+                  - group "13 / 54" [ref=f5e794]:
+                    - img "Qarpentri" [ref=f5e796]
+                  - group "14 / 54" [ref=f5e797]:
+                    - img "Asian Paints" [ref=f5e799]
+                  - group "15 / 54" [ref=f5e800]:
+                    - img "Arrivae" [ref=f5e802]
+                  - group "16 / 54" [ref=f5e803]:
+                    - img "Wove Projects" [ref=f5e805]
+                  - group "17 / 54" [ref=f5e806]:
+                    - img "HCD" [ref=f5e808]
+                  - group "18 / 54" [ref=f5e809]:
+                    - img "DesignCafe" [ref=f5e811]
+                  - group "19 / 54" [ref=f5e812]:
+                    - img "Decotales" [ref=f5e814]
+                  - group "20 / 54" [ref=f5e815]:
+                    - img "Homzinterio" [ref=f5e817]
+                  - group "21 / 54" [ref=f5e818]:
+                    - img "Spacemaker" [ref=f5e820]
+                  - group "22 / 54" [ref=f5e821]:
+                    - img "Yoho" [ref=f5e823]
+                  - group "23 / 54" [ref=f5e824]:
+                    - img "Bonito" [ref=f5e826]
+                  - group "24 / 54" [ref=f5e827]:
+                    - img "Homelane" [ref=f5e829]
+                  - group "25 / 54" [ref=f5e830]:
+                    - img "Chattels" [ref=f5e832]
+                  - group "26 / 54" [ref=f5e833]:
+                    - img "Indo Interiors" [ref=f5e835]
+                  - group "27 / 54" [ref=f5e836]:
+                    - img "DreamDots" [ref=f5e838]
+                  - group "28 / 54" [ref=f5e839]:
+                    - img "Furdo" [ref=f5e841]
+                  - group "29 / 54" [ref=f5e842]:
+                    - img "Livspace" [ref=f5e844]
+                  - group "30 / 54" [ref=f5e845]:
+                    - img "Livin" [ref=f5e847]
+                  - group "31 / 54" [ref=f5e848]:
+                    - img "Qarpentri" [ref=f5e850]
+                  - group "32 / 54" [ref=f5e851]:
+                    - img "Asian Paints" [ref=f5e853]
+                  - group "33 / 54" [ref=f5e854]:
+                    - img "Arrivae" [ref=f5e856]
+                  - group "34 / 54" [ref=f5e857]:
+                    - img "Wove Projects" [ref=f5e859]
+                  - group "35 / 54" [ref=f5e860]:
+                    - img "HCD" [ref=f5e862]
+                  - group "36 / 54" [ref=f5e863]:
+                    - img "DesignCafe" [ref=f5e865]
+                  - group "37 / 54" [ref=f5e866]:
+                    - img "Decotales" [ref=f5e868]
+                  - group "38 / 54" [ref=f5e869]:
+                    - img "Homzinterio" [ref=f5e871]
+                  - group "39 / 54" [ref=f5e872]:
+                    - img "Spacemaker" [ref=f5e874]
+                  - group "40 / 54" [ref=f5e875]:
+                    - img "Yoho" [ref=f5e877]
+                  - group "41 / 54" [ref=f5e878]:
+                    - img "Bonito" [ref=f5e880]
+                  - group "42 / 54" [ref=f5e881]:
+                    - img "Homelane" [ref=f5e883]
+                  - group "43 / 54" [ref=f5e884]:
+                    - img "Chattels" [ref=f5e886]
+                  - group "44 / 54" [ref=f5e887]:
+                    - img "Indo Interiors" [ref=f5e889]
+                  - group "45 / 54" [ref=f5e890]:
+                    - img "DreamDots" [ref=f5e892]
+                  - group "46 / 54" [ref=f5e893]:
+                    - img "Furdo" [ref=f5e895]
+                  - group "47 / 54" [ref=f5e896]:
+                    - img "Livspace" [ref=f5e898]
+                  - group "48 / 54" [ref=f5e899]:
+                    - img "Livin" [ref=f5e901]
+                  - group "49 / 54" [ref=f5e902]:
+                    - img "Qarpentri" [ref=f5e904]
+                  - group "50 / 54" [ref=f5e905]:
+                    - img "Asian Paints" [ref=f5e907]
+                  - group "51 / 54" [ref=f5e908]:
+                    - img "Arrivae" [ref=f5e910]
+                  - group "52 / 54" [ref=f5e911]:
+                    - img "Wove Projects" [ref=f5e913]
+                  - group "53 / 54" [ref=f5e914]:
+                    - img "HCD" [ref=f5e916]
+                  - group "54 / 54" [ref=f5e917]:
+                    - img "DesignCafe" [ref=f5e919]
+            - generic [ref=f5e920]:
+              - link "Interior Designers in Indore" [ref=f5e921] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/home-interior/interior-designers-in-Indore?inc=hp_banner_bottom
+              - link "Get Instant Quote" [ref=f5e922] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/home-interior/requirments?nav=fh&inc=hp_banner_bottom
+      - generic [ref=f5e926]:
+        - generic [ref=f5e927]:
+          - generic [ref=f5e928]: PropWorth
+          - generic [ref=f5e929]: Check Estimated Transaction Price of any Property
+          - list [ref=f5e930]:
+            - listitem [ref=f5e931]: 98% accuracy backed by ML models
+            - listitem [ref=f5e932]: Insight from 1 Crore + listings posted annually
+        - generic [ref=f5e934]:
+          - generic [ref=f5e939]:
+            - textbox "Enter Project/Locality" [ref=f5e944]
+            - generic [ref=f5e945] [cursor=pointer]: Get Estimate
+          - generic [ref=f5e946]: Most accurate estimate in just 30 seconds
+      - generic [ref=f5e949]:
+        - generic [ref=f5e950]:
+          - generic [ref=f5e951]: Top Projects
+          - link "See all Projects" [ref=f5e955] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=f5e958]:
+          - button "Next slide" [ref=f5e959] [cursor=pointer]:
+            - link [ref=f5e960]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e962]:
+            - group "1 / 6" [ref=f5e963]:
+              - link "Emerald Forum Emerald Forum Emerald Developers AB Road, Indore Office Space & Showroom ₹ 75 Lac onwards Marketed by Emerald Developers View Details" [ref=f5e965] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/emerald-forum-ab-road-indore-pdpid-4d4235343530393337/prjDtId-4d4231303537383339&campaignCode=OLI-976728
+                - img "Emerald Forum" [ref=f5e967]
+                - generic [ref=f5e968]:
+                  - generic [ref=f5e969]: Emerald Forum
+                  - generic [ref=f5e970]: Emerald Developers
+                  - generic [ref=f5e971]: AB Road, Indore
+                  - generic [ref=f5e972]: Office Space & Showroom
+                  - generic [ref=f5e973]: ₹ 75 Lac onwards
+                  - generic [ref=f5e974]: Marketed by Emerald Developers
+                  - generic [ref=f5e975]: View Details
+            - group "2 / 6" [ref=f5e977]:
+              - link "NRK FutureX NRK FutureX by NRK Developers MR 10, Indore Office Space, Showroom Price on request Marketed by Namasthetu Infra & Developers View Details" [ref=f5e979] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/nrk-futurex-mr-10-indore-pdpid-4d4235343536343839/prjDtId-4d4231313234303933&campaignCode=OLI-997473
+                - img "NRK FutureX" [ref=f5e981]
+                - generic [ref=f5e982]:
+                  - generic [ref=f5e983]: NRK FutureX
+                  - generic [ref=f5e984]: by NRK Developers
+                  - generic [ref=f5e985]: MR 10, Indore
+                  - generic [ref=f5e986]: Office Space, Showroom
+                  - generic [ref=f5e987]: Price on request
+                  - generic [ref=f5e988]: Marketed by Namasthetu Infra & Developers
+                  - generic [ref=f5e989]: View Details
+            - group "3 / 6" [ref=f5e991]:
+              - link "Shri Krishna The Divine Shri Krishna The Divine by Shri Krishna DevCon Ltd Kanadia Main Road, Indore 3, 4 BHK Flats ₹ 2.43 Cr onwards Marketed by Shri Krishna DevCon Ltd View Details" [ref=f5e993] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/shri-krishna-the-divine-kanadia-main-road-indore-pdpid-4d4235343532343939/prjDtId-4d4231313632393837&campaignCode=OLI-1005287
+                - img "Shri Krishna The Divine" [ref=f5e995]
+                - generic [ref=f5e996]:
+                  - generic [ref=f5e997]: Shri Krishna The Divine
+                  - generic [ref=f5e998]: by Shri Krishna DevCon Ltd
+                  - generic [ref=f5e999]: Kanadia Main Road, Indore
+                  - generic [ref=f5e1000]: 3, 4 BHK Flats
+                  - generic [ref=f5e1001]: ₹ 2.43 Cr onwards
+                  - generic [ref=f5e1002]: Marketed by Shri Krishna DevCon Ltd
+                  - generic [ref=f5e1003]: View Details
+            - group "4 / 6" [ref=f5e1005]:
+              - link "MARS Siddhanta Niketan MARS Siddhanta Niketan by Mars Developers Ujjain Indore Road, Indore 2, 3 BHK Flats ₹ 53.8 Lac onwards Marketed by Mars Developers View Details" [ref=f5e1007] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/mars-siddhanta-niketan-ujjain-indore-road-indore-pdpid-4d4235343538383435/prjDtId-4d4231313532393639&campaignCode=OLI-1002344
+                - img "MARS Siddhanta Niketan" [ref=f5e1009]
+                - generic [ref=f5e1010]:
+                  - generic [ref=f5e1011]: MARS Siddhanta Niketan
+                  - generic [ref=f5e1012]: by Mars Developers
+                  - generic [ref=f5e1013]: Ujjain Indore Road, Indore
+                  - generic [ref=f5e1014]: 2, 3 BHK Flats
+                  - generic [ref=f5e1015]: ₹ 53.8 Lac onwards
+                  - generic [ref=f5e1016]: Marketed by Mars Developers
+                  - generic [ref=f5e1017]: View Details
+            - group "5 / 6" [ref=f5e1019]:
+              - link "Serenity Reserve Serenity Reserve by Prakrati Realtor Scheme No 140, Indore 3, 4 BHK Flats Price on Request Marketed by Prakrati Realtor View Details" [ref=f5e1021] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/serenity-reserve-scheme-no-140-indore-pdpid-4d4235343435353637/prjDtId-4d42393936313531&campaignCode=OLI-1001193
+                - img "Serenity Reserve" [ref=f5e1023]
+                - generic [ref=f5e1024]:
+                  - generic [ref=f5e1025]: Serenity Reserve
+                  - generic [ref=f5e1026]: by Prakrati Realtor
+                  - generic [ref=f5e1027]: Scheme No 140, Indore
+                  - generic [ref=f5e1028]: 3, 4 BHK Flats
+                  - generic [ref=f5e1029]: Price on Request
+                  - generic [ref=f5e1030]: Marketed by Prakrati Realtor
+                  - generic [ref=f5e1031]: View Details
+            - group "6 / 6" [ref=f5e1033]:
+              - 'link "NM Heritage OFFER Festive Offer: Pay just 25% now, 75% at registration! NM Heritage by NM Creations Bicholi Mardana, Indore 2, 3 BHK Flats ₹ 45.7 Lac onwards Marketed by NM Creations View Details" [ref=f5e1035] [cursor=pointer]':
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/nm-heritage-bicholi-mardana-indore-pdpid-4d4235343531323839/prjDtId-4d4231303539313939&campaignCode=OLI-986232
+                - generic [ref=f5e1036]:
+                  - img "NM Heritage" [ref=f5e1037]
+                  - generic [ref=f5e1038]: OFFER
+                  - generic [ref=f5e1039]:
+                    - generic [ref=f5e1040]: "Festive Offer:"
+                    - generic [ref=f5e1041]: Pay just 25% now, 75% at registration!
+                - generic [ref=f5e1042]:
+                  - generic [ref=f5e1043]: NM Heritage
+                  - generic [ref=f5e1044]: by NM Creations
+                  - generic [ref=f5e1045]: Bicholi Mardana, Indore
+                  - generic [ref=f5e1046]: 2, 3 BHK Flats
+                  - generic [ref=f5e1047]: ₹ 45.7 Lac onwards
+                  - generic [ref=f5e1048]: Marketed by NM Creations
+                  - generic [ref=f5e1049]: View Details
+      - generic [ref=f5e1053]:
+        - generic [ref=f5e1054]:
+          - heading "New Project Gallery" [level=3] [ref=f5e1055]
+          - link "See all Projects" [ref=f5e1059] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=f5e1062]:
+          - button "Next slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e1064]:
+            - group "1 / 5" [ref=f5e1065]:
+              - link "Shubhashish Forest Mansion Phase I Shubhashish Forest Mansion The House of Shubhashish Ujjain Indore Road Residential Plots ₹ 61.8 Lac onwards Marketed by The House of Shubhashish" [ref=f5e1067] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/shubhashish-forest-mansion-ujjain-indore-road-indore-pdpid-4d4235343632353131/prjDtId-4d4231313834383231&campaignCode=OLI-1008088
+                - img "Shubhashish Forest Mansion Phase I" [ref=f5e1069]
+                - generic [ref=f5e1070]:
+                  - generic [ref=f5e1071]: Shubhashish Forest Mansion
+                  - generic [ref=f5e1072]: The House of Shubhashish
+                  - generic [ref=f5e1073]: Ujjain Indore Road
+                  - generic [ref=f5e1074]: Residential Plots
+                  - generic [ref=f5e1075]: ₹ 61.8 Lac onwards
+                  - generic [ref=f5e1076]: Marketed by The House of Shubhashish
+            - group "2 / 5" [ref=f5e1077]:
+              - link "Shekhar Unity Shekhar Unity Shekhar Construction Rajiv Gandhi Circle 2 BHK Flats Price on request Marketed by Indodrops" [ref=f5e1079] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/shekhar-unity-rajiv-gandhi-circle-indore-pdpid-4d4235343232353331/prjDtId-4d42373137373939&campaignCode=OLI-996858
+                - img "Shekhar Unity" [ref=f5e1081]
+                - generic [ref=f5e1082]:
+                  - generic [ref=f5e1083]: Shekhar Unity
+                  - generic [ref=f5e1084]: Shekhar Construction
+                  - generic [ref=f5e1085]: Rajiv Gandhi Circle
+                  - generic [ref=f5e1086]: 2 BHK Flats
+                  - generic [ref=f5e1087]: Price on request
+                  - generic [ref=f5e1088]: Marketed by Indodrops
+            - group "3 / 5" [ref=f5e1089]:
+              - link "Divine Vista Divine Vista Divya Murti Buildcon Ujjain Indore Road 2 BHK Flats ₹ 51 Lac onwards Marketed by Divya Murti Buildcon" [ref=f5e1091] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/divya-murti-divine-vista-Ujjain-Indore-Road-indore-pdpid-4d4235343232333531/prjDtId-4d4231313232323933&campaignCode=OLI-996646
+                - img "Divine Vista" [ref=f5e1093]
+                - generic [ref=f5e1094]:
+                  - generic [ref=f5e1095]: Divine Vista
+                  - generic [ref=f5e1096]: Divya Murti Buildcon
+                  - generic [ref=f5e1097]: Ujjain Indore Road
+                  - generic [ref=f5e1098]: 2 BHK Flats
+                  - generic [ref=f5e1099]: ₹ 51 Lac onwards
+                  - generic [ref=f5e1100]: Marketed by Divya Murti Buildcon
+            - group "4 / 5" [ref=f5e1101]:
+              - link "Venkatesh Dham Venkatesh Dham Venkatesh Dham Realtors Airport Road 3 BHK Villas Price on request Marketed by Venkatesh Dham Realtors" [ref=f5e1103] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/venkatesh-dham-airport-road-indore-pdpid-4d4235343536323637/prjDtId-4d4231313231323339&campaignCode=OLI-996859
+                - img "Venkatesh Dham" [ref=f5e1105]
+                - generic [ref=f5e1106]:
+                  - generic [ref=f5e1107]: Venkatesh Dham
+                  - generic [ref=f5e1108]: Venkatesh Dham Realtors
+                  - generic [ref=f5e1109]: Airport Road
+                  - generic [ref=f5e1110]: 3 BHK Villas
+                  - generic [ref=f5e1111]: Price on request
+                  - generic [ref=f5e1112]: Marketed by Venkatesh Dham Realtors
+            - group "5 / 5" [ref=f5e1113]:
+              - link "DCNPL Hills Vista DCNPL Hills Vista DCNPL Pvt Ltd Super Corridor 2, 3, 4 BHK Flats ₹ 80 Lac onwards Marketed by DCNPL Pvt Ltd" [ref=f5e1115] [cursor=pointer]:
+                - /url: /bricks/campaign.html?pageName=https://www.magicbricks.com/dcnpl-hills-vistaa-super-corridor-indore-pdpid-4d4235303236313639/prjDtId-4d4231313438343733&campaignCode=OLI-1001840
+                - img "DCNPL Hills Vista" [ref=f5e1117]
+                - generic [ref=f5e1118]:
+                  - generic [ref=f5e1119]: DCNPL Hills Vista
+                  - generic [ref=f5e1120]: DCNPL Pvt Ltd
+                  - generic [ref=f5e1121]: Super Corridor
+                  - generic [ref=f5e1122]: 2, 3, 4 BHK Flats
+                  - generic [ref=f5e1123]: ₹ 80 Lac onwards
+                  - generic [ref=f5e1124]: Marketed by DCNPL Pvt Ltd
+      - generic [ref=f5e1128]:
+        - generic [ref=f5e1130]:
+          - generic [ref=f5e1131]: Explore
+          - generic [ref=f5e1132]: Popular Localities in Indore
+        - generic [ref=f5e1134]:
+          - button "Next slide" [ref=f5e1135] [cursor=pointer]:
+            - link [ref=f5e1136]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e1138]:
+            - group "1 / 8" [ref=f5e1139]:
+              - link "MR 11 ₹4,996 - ₹19,835 per sqft 3.8 6 Reviews 730 Properties for Sale" [ref=f5e1141] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1142]: MR 11
+                - generic [ref=f5e1145]: ₹4,996 - ₹19,835 per sqft
+                - list [ref=f5e1146]:
+                  - listitem [ref=f5e1147]:
+                    - generic [ref=f5e1148]: "3.8"
+                  - listitem [ref=f5e1149]:
+                    - generic [ref=f5e1150]: 6 Reviews
+                - generic [ref=f5e1151]: 730 Properties for Sale
+            - group "2 / 8" [ref=f5e1155]:
+              - link "Mayakhedi ₹4,018 - ₹19,835 per sqft 4.5 2 Reviews 125 Properties for Sale" [ref=f5e1157] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1158]: Mayakhedi
+                - generic [ref=f5e1161]: ₹4,018 - ₹19,835 per sqft
+                - list [ref=f5e1162]:
+                  - listitem [ref=f5e1163]:
+                    - generic [ref=f5e1164]: "4.5"
+                  - listitem [ref=f5e1165]:
+                    - generic [ref=f5e1166]: 2 Reviews
+                - generic [ref=f5e1167]: 125 Properties for Sale
+            - group "3 / 8" [ref=f5e1171]:
+              - link "Bicholi Mardana ₹4,175 - ₹19,835 per sqft 4.4 56 Reviews 220 Properties for Sale" [ref=f5e1173] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1174]: Bicholi Mardana
+                - generic [ref=f5e1177]: ₹4,175 - ₹19,835 per sqft
+                - list [ref=f5e1178]:
+                  - listitem [ref=f5e1179]:
+                    - generic [ref=f5e1180]: "4.4"
+                  - listitem [ref=f5e1181]:
+                    - generic [ref=f5e1182]: 56 Reviews
+                - generic [ref=f5e1183]: 220 Properties for Sale
+            - group "4 / 8" [ref=f5e1187]:
+              - link "AB Road ₹3,660 - ₹19,835 per sqft 4.1 122 Reviews 186 Properties for Sale" [ref=f5e1189] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1190]: AB Road
+                - generic [ref=f5e1193]: ₹3,660 - ₹19,835 per sqft
+                - list [ref=f5e1194]:
+                  - listitem [ref=f5e1195]:
+                    - generic [ref=f5e1196]: "4.1"
+                  - listitem [ref=f5e1197]:
+                    - generic [ref=f5e1198]: 122 Reviews
+                - generic [ref=f5e1199]: 186 Properties for Sale
+            - group "5 / 8" [ref=f5e1203]:
+              - link "Super Corridor ₹3,207 - ₹19,835 per sqft 4.2 137 Reviews 100 Properties for Sale" [ref=f5e1205] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1206]: Super Corridor
+                - generic [ref=f5e1209]: ₹3,207 - ₹19,835 per sqft
+                - list [ref=f5e1210]:
+                  - listitem [ref=f5e1211]:
+                    - generic [ref=f5e1212]: "4.2"
+                  - listitem [ref=f5e1213]:
+                    - generic [ref=f5e1214]: 137 Reviews
+                - generic [ref=f5e1215]: 100 Properties for Sale
+            - group "6 / 8" [ref=f5e1219]:
+              - link "Vijay Nagar ₹4,246 - ₹19,835 per sqft 4.1 187 Reviews 118 Properties for Sale" [ref=f5e1221] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1222]: Vijay Nagar
+                - generic [ref=f5e1225]: ₹4,246 - ₹19,835 per sqft
+                - list [ref=f5e1226]:
+                  - listitem [ref=f5e1227]:
+                    - generic [ref=f5e1228]: "4.1"
+                  - listitem [ref=f5e1229]:
+                    - generic [ref=f5e1230]: 187 Reviews
+                - generic [ref=f5e1231]: 118 Properties for Sale
+            - group "7 / 8" [ref=f5e1235]:
+              - link "Silicon City ₹1,923 - ₹19,835 per sqft 3.7 28 Reviews 77 Properties for Sale" [ref=f5e1237] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1238]: Silicon City
+                - generic [ref=f5e1241]: ₹1,923 - ₹19,835 per sqft
+                - list [ref=f5e1242]:
+                  - listitem [ref=f5e1243]:
+                    - generic [ref=f5e1244]: "3.7"
+                  - listitem [ref=f5e1245]:
+                    - generic [ref=f5e1246]: 28 Reviews
+                - generic [ref=f5e1247]: 77 Properties for Sale
+            - group "8 / 8" [ref=f5e1252]:
+              - link "Mahalaxmi Nagar ₹4,191 - ₹19,835 per sqft 3.9 102 Reviews 117 Properties for Sale" [ref=f5e1254] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1255]: Mahalaxmi Nagar
+                - generic [ref=f5e1258]: ₹4,191 - ₹19,835 per sqft
+                - list [ref=f5e1259]:
+                  - listitem [ref=f5e1260]:
+                    - generic [ref=f5e1261]: "3.9"
+                  - listitem [ref=f5e1262]:
+                    - generic [ref=f5e1263]: 102 Reviews
+                - generic [ref=f5e1264]: 117 Properties for Sale
+      - generic [ref=f5e1271]:
+        - generic [ref=f5e1272]:
+          - generic [ref=f5e1273]: Exclusive Owner Properties in Indore
+          - link "See all Properties" [ref=f5e1274] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=f5e1277]:
+          - button "Next slide" [ref=f5e1278] [cursor=pointer]:
+            - link [ref=f5e1279]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e1281]:
+            - group "1 / 10" [ref=f5e1282]:
+              - link "1 2 BHK Flat ₹50 Lac Swasthya Nagar, Indore Ready to Move View Details" [ref=f5e1284] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1285]: "1"
+                - generic [ref=f5e1287]:
+                  - generic [ref=f5e1288]: 2 BHK Flat
+                  - generic [ref=f5e1289]: ₹50 Lac
+                  - generic [ref=f5e1290]: Swasthya Nagar, Indore
+                  - generic [ref=f5e1291]: Ready to Move
+                  - generic [ref=f5e1292]: View Details
+            - group "2 / 10" [ref=f5e1294]:
+              - link "11 2 BHK Flat ₹85 Lac Bicholi Mardana, Indore Ready to Move View Details" [ref=f5e1296] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1297]: "11"
+                - generic [ref=f5e1299]:
+                  - generic [ref=f5e1300]: 2 BHK Flat
+                  - generic [ref=f5e1301]: ₹85 Lac
+                  - generic [ref=f5e1302]: Bicholi Mardana, Indore
+                  - generic [ref=f5e1303]: Ready to Move
+                  - generic [ref=f5e1304]: View Details
+            - group "3 / 10" [ref=f5e1306]:
+              - link "15 2 BHK Flat ₹55 Lac Rau, Indore Ready to Move View Details" [ref=f5e1308] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1309]: "15"
+                - generic [ref=f5e1311]:
+                  - generic [ref=f5e1312]: 2 BHK Flat
+                  - generic [ref=f5e1313]: ₹55 Lac
+                  - generic [ref=f5e1314]: Rau, Indore
+                  - generic [ref=f5e1315]: Ready to Move
+                  - generic [ref=f5e1316]: View Details
+            - group "4 / 10" [ref=f5e1318]:
+              - link "11 2 BHK Flat ₹35 Lac Dream City, Indore Ready to Move View Details" [ref=f5e1320] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1321]: "11"
+                - generic [ref=f5e1323]:
+                  - generic [ref=f5e1324]: 2 BHK Flat
+                  - generic [ref=f5e1325]: ₹35 Lac
+                  - generic [ref=f5e1326]: Dream City, Indore
+                  - generic [ref=f5e1327]: Ready to Move
+                  - generic [ref=f5e1328]: View Details
+            - group "5 / 10" [ref=f5e1330]:
+              - link "9 3 BHK Flat ₹2.40 Cr Scheme No 140, Indore Ready to Move View Details" [ref=f5e1332] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1333]: "9"
+                - generic [ref=f5e1335]:
+                  - generic [ref=f5e1336]: 3 BHK Flat
+                  - generic [ref=f5e1337]: ₹2.40 Cr
+                  - generic [ref=f5e1338]: Scheme No 140, Indore
+                  - generic [ref=f5e1339]: Ready to Move
+                  - generic [ref=f5e1340]: View Details
+            - group "6 / 10" [ref=f5e1342]:
+              - link "10 2 BHK Flat ₹75 Lac Niranjanpur, Indore Ready to Move View Details" [ref=f5e1344] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1345]: "10"
+                - generic [ref=f5e1347]:
+                  - generic [ref=f5e1348]: 2 BHK Flat
+                  - generic [ref=f5e1349]: ₹75 Lac
+                  - generic [ref=f5e1350]: Niranjanpur, Indore
+                  - generic [ref=f5e1351]: Ready to Move
+                  - generic [ref=f5e1352]: View Details
+            - group "7 / 10" [ref=f5e1354]:
+              - link "16 3 BHK Flat ₹60 Lac Chhota Bangarda, Indore Ready to Move View Details" [ref=f5e1356] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1357]: "16"
+                - generic [ref=f5e1359]:
+                  - generic [ref=f5e1360]: 3 BHK Flat
+                  - generic [ref=f5e1361]: ₹60 Lac
+                  - generic [ref=f5e1362]: Chhota Bangarda, Indore
+                  - generic [ref=f5e1363]: Ready to Move
+                  - generic [ref=f5e1364]: View Details
+            - group "8 / 10" [ref=f5e1366]:
+              - link "2 3 BHK Flat ₹1.15 Cr New Palasiya, Indore Ready to Move View Details" [ref=f5e1368] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1369]: "2"
+                - generic [ref=f5e1371]:
+                  - generic [ref=f5e1372]: 3 BHK Flat
+                  - generic [ref=f5e1373]: ₹1.15 Cr
+                  - generic [ref=f5e1374]: New Palasiya, Indore
+                  - generic [ref=f5e1375]: Ready to Move
+                  - generic [ref=f5e1376]: View Details
+            - group "9 / 10" [ref=f5e1378]:
+              - link "18 2 BHK Flat ₹75 Lac Nipania, Indore Ready to Move View Details" [ref=f5e1380] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1381]: "18"
+                - generic [ref=f5e1384]:
+                  - generic [ref=f5e1385]: 2 BHK Flat
+                  - generic [ref=f5e1386]: ₹75 Lac
+                  - generic [ref=f5e1387]: Nipania, Indore
+                  - generic [ref=f5e1388]: Ready to Move
+                  - generic [ref=f5e1389]: View Details
+            - group "10 / 10" [ref=f5e1391]:
+              - link "17 3 BHK Flat ₹1.90 Cr Apollo DB City, Indore Ready to Move View Details" [ref=f5e1393] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1394]: "17"
+                - generic [ref=f5e1397]:
+                  - generic [ref=f5e1398]: 3 BHK Flat
+                  - generic [ref=f5e1399]: ₹1.90 Cr
+                  - generic [ref=f5e1400]: Apollo DB City, Indore
+                  - generic [ref=f5e1401]: Ready to Move
+                  - generic [ref=f5e1402]: View Details
+      - generic [ref=f5e1406]:
+        - generic [ref=f5e1407]: Advice & Tools
+        - generic [ref=f5e1411]:
+          - button "Next slide" [ref=f5e1412] [cursor=pointer]:
+            - link [ref=f5e1413]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e1415]:
+            - group "1 / 5" [ref=f5e1416]:
+              - link "EMI Calculator Know how much you'll have to pay every month on your loan View now" [ref=f5e1418] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1420]: EMI Calculator
+                - generic [ref=f5e1421]: Know how much you'll have to pay every month on your loan
+                - generic [ref=f5e1422]: View now
+            - group "2 / 5" [ref=f5e1423]:
+              - link "Best Home Loan Offers Get the best bank offers curated just for your profile View now" [ref=f5e1425] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1427]: Best Home Loan Offers
+                - generic [ref=f5e1428]: Get the best bank offers curated just for your profile
+                - generic [ref=f5e1429]: View now
+            - group "3 / 5" [ref=f5e1430]:
+              - link "Interiors Budget Estimator Know the cost of getting your full/partial home interiors done View now" [ref=f5e1432] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1434]: Interiors Budget Estimator
+                - generic [ref=f5e1435]: Know the cost of getting your full/partial home interiors done
+                - generic [ref=f5e1436]: View now
+            - group "4 / 5" [ref=f5e1437]:
+              - link "Rates & Trends Know all about Property Rates & Trends in your city View now" [ref=f5e1439] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1441]: Rates & Trends
+                - generic [ref=f5e1442]: Know all about Property Rates & Trends in your city
+                - generic [ref=f5e1443]: View now
+            - group "5 / 5" [ref=f5e1444]:
+              - link "Research Insights Get experts insights and research reports on real estate View now" [ref=f5e1446] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1448]: Research Insights
+                - generic [ref=f5e1449]: Get experts insights and research reports on real estate
+                - generic [ref=f5e1450]: View now
+      - generic [ref=f5e1453]:
+        - heading "#PataBadloLifeBadlo Inspiration" [level=2] [ref=f5e1455]
+        - generic [ref=f5e1456]:
+          - generic [ref=f5e1457]:
+            - generic [ref=f5e1458]: Research Insights
+            - 'link "Pata Badlo Life Badlo Research Insights Banner India''s Migration Story: Drivers, Disruptions, and Real Estate Impact Click Here" [ref=f5e1459] [cursor=pointer]':
+              - /url: https://cdn.staticmb.com/magicservicestatic/images/pblb-report.pdf
+              - img "Pata Badlo Life Badlo Research Insights Banner" [ref=f5e1461]
+              - generic [ref=f5e1462]:
+                - generic [ref=f5e1463]: "India's Migration Story: Drivers, Disruptions, and Real Estate Impact"
+                - generic [ref=f5e1464]: Click Here
+          - generic [ref=f5e1465]:
+            - generic [ref=f5e1466]: Contest Alert
+            - link [ref=f5e1467] [cursor=pointer]:
+              - /url: https://property.magicbricks.com/microsite/lp/patabadlolifebadlo/?inc=pblb_web_homepage_pblbwidget_contest
+              - img "Pata Badlo Life Badlo Contest Banner" [ref=f5e1468]
+      - generic [ref=f5e1471]:
+        - heading "Your Real Estate Guide" [level=2] [ref=f5e1473]
+        - generic [ref=f5e1474]:
+          - generic [ref=f5e1475]:
+            - generic [ref=f5e1476]: Industry Insights
+            - list [ref=f5e1477]:
+              - listitem [ref=f5e1478]:
+                - link "Real Estate Investment in India - A Beneficial Option" [ref=f5e1479] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/blog/why-real-estate-is-still-the-most-reliable-investment-in-india/125021.html
+              - listitem [ref=f5e1481]:
+                - link "Occupancy Certificate (OC) - Meaning, Documents Required, and Importance" [ref=f5e1482] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/blog/what-is-an-occupancy-certificate-and-why-is-it-necessary/114591.html
+              - listitem [ref=f5e1484]:
+                - link "Ready Reckoner Rate - What Does it Mean and How to Calculate It?" [ref=f5e1485] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/blog/ready-reckoner-rate/125603.html
+              - listitem [ref=f5e1487]:
+                - link "Old-World Charm vs Modern Amenities in Indore’s Mahalakshmi Nagar – Mahalaxmi Nagar" [ref=f5e1488] [cursor=pointer]:
+                  - /url: https://www.magicbricks.com/blog/old-world-charm-vs-modern-amenities-in-indore-mahalaxmi-nagar-mahalakshmi-nagar/147730.html
+              - listitem [ref=f5e1490]:
+                - 'link "Indore Metro: Route, Map, Opening, & Real Estate Impact" [ref=f5e1491] [cursor=pointer]':
+                  - /url: https://www.magicbricks.com/blog/indore-metro/129102.html
+            - link "See all" [ref=f5e1493] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/news-in-Indore/type-ind-insight/tag-4d42496e646f7265/cat-Buy
+          - generic [ref=f5e1494]:
+            - generic [ref=f5e1495]: Legal Updates
+            - generic [ref=f5e1496]:
+              - link "Format of Will and How to Write a Will? Watch video" [ref=f5e1498] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - generic [ref=f5e1502]:
+                  - generic [ref=f5e1503]: Format of Will and How to Write a Will?
+                  - generic [ref=f5e1504]: Watch video
+              - link "What is a Conveyance Deed and Why Is It Important? Read article" [ref=f5e1506] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/blog/what-is-a-conveyance-deed--why-is-it-important/115034.html
+                - generic [ref=f5e1509]:
+                  - generic [ref=f5e1510]: What is a Conveyance Deed and Why Is It Important?
+                  - generic [ref=f5e1511]: Read article
+            - link "See all" [ref=f5e1512] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/news-in-Indore/type-o/tag-Legal,See_More
+            - link "Explore Services" [ref=f5e1513] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/propertyservices/legal-services?inc=propservices_homepage_topicon
+      - generic [ref=f5e1516]:
+        - generic [ref=f5e1517]:
+          - generic [ref=f5e1518]: Fresh Properties in Indore
+          - link "See all Properties" [ref=f5e1519] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=f5e1522]:
+          - button "Next slide" [ref=f5e1523] [cursor=pointer]:
+            - link [ref=f5e1524]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e1526]:
+            - group "1 / 8" [ref=f5e1527]:
+              - link "10 4 BHK Flat ₹1.15 Cr 2500 sqft Indore Bypass Road, Indore Ready to Move View Details" [ref=f5e1529] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1530]: "10"
+                - generic [ref=f5e1532]:
+                  - generic [ref=f5e1533]: 4 BHK Flat
+                  - generic [ref=f5e1534]: ₹1.15 Cr 2500 sqft
+                  - generic [ref=f5e1535]: Indore Bypass Road, Indore
+                  - generic [ref=f5e1536]: Ready to Move
+                  - generic [ref=f5e1537]: View Details
+            - group "2 / 8" [ref=f5e1539]:
+              - link "56 3 BHK Flat ₹83 Lac 1630 sqft Bijalpur, Indore Under Construction View Details" [ref=f5e1541] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1542]: "56"
+                - generic [ref=f5e1544]:
+                  - generic [ref=f5e1545]: 3 BHK Flat
+                  - generic [ref=f5e1546]: ₹83 Lac 1630 sqft
+                  - generic [ref=f5e1547]: Bijalpur, Indore
+                  - generic [ref=f5e1548]: Under Construction
+                  - generic [ref=f5e1549]: View Details
+            - group "3 / 8" [ref=f5e1551]:
+              - link "8 4 BHK Flat ₹4.75 Cr 3700 sqft Nipania, Indore Ready to Move View Details" [ref=f5e1553] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1554]: "8"
+                - generic [ref=f5e1556]:
+                  - generic [ref=f5e1557]: 4 BHK Flat
+                  - generic [ref=f5e1558]: ₹4.75 Cr 3700 sqft
+                  - generic [ref=f5e1559]: Nipania, Indore
+                  - generic [ref=f5e1560]: Ready to Move
+                  - generic [ref=f5e1561]: View Details
+            - group "4 / 8" [ref=f5e1563]:
+              - link "10 2 BHK Flat ₹53.1 Lac 1022 sqft Jakhya, Indore Ready to Move View Details" [ref=f5e1565] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1566]: "10"
+                - generic [ref=f5e1568]:
+                  - generic [ref=f5e1569]: 2 BHK Flat
+                  - generic [ref=f5e1570]: ₹53.1 Lac 1022 sqft
+                  - generic [ref=f5e1571]: Jakhya, Indore
+                  - generic [ref=f5e1572]: Ready to Move
+                  - generic [ref=f5e1573]: View Details
+            - group "5 / 8" [ref=f5e1575]:
+              - link "12 2 BHK Flat ₹53 Lac 1020 sqft Jakhya, Indore Ready to Move View Details" [ref=f5e1577] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1578]: "12"
+                - generic [ref=f5e1580]:
+                  - generic [ref=f5e1581]: 2 BHK Flat
+                  - generic [ref=f5e1582]: ₹53 Lac 1020 sqft
+                  - generic [ref=f5e1583]: Jakhya, Indore
+                  - generic [ref=f5e1584]: Ready to Move
+                  - generic [ref=f5e1585]: View Details
+            - group "6 / 8" [ref=f5e1587]:
+              - link "5 4 BHK Flat ₹1.70 Cr 1100 sqft AB Road, Indore Under Construction View Details" [ref=f5e1589] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1590]: "5"
+                - generic [ref=f5e1592]:
+                  - generic [ref=f5e1593]: 4 BHK Flat
+                  - generic [ref=f5e1594]: ₹1.70 Cr 1100 sqft
+                  - generic [ref=f5e1595]: AB Road, Indore
+                  - generic [ref=f5e1596]: Under Construction
+                  - generic [ref=f5e1597]: View Details
+            - group "7 / 8" [ref=f5e1599]:
+              - link "5 2 BHK Flat ₹51.5 Lac 1096 sqft Bicholi Mardana, Indore Under Construction View Details" [ref=f5e1601] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1602]: "5"
+                - generic [ref=f5e1604]:
+                  - generic [ref=f5e1605]: 2 BHK Flat
+                  - generic [ref=f5e1606]: ₹51.5 Lac 1096 sqft
+                  - generic [ref=f5e1607]: Bicholi Mardana, Indore
+                  - generic [ref=f5e1608]: Under Construction
+                  - generic [ref=f5e1609]: View Details
+            - group "8 / 8" [ref=f5e1611]:
+              - link "11 3 BHK Flat ₹1.10 Cr 750 sqft Bengali Square, Indore Ready to Move View Details" [ref=f5e1613] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1614]: "11"
+                - generic [ref=f5e1616]:
+                  - generic [ref=f5e1617]: 3 BHK Flat
+                  - generic [ref=f5e1618]: ₹1.10 Cr 750 sqft
+                  - generic [ref=f5e1619]: Bengali Square, Indore
+                  - generic [ref=f5e1620]: Ready to Move
+                  - generic [ref=f5e1621]: View Details
+      - generic [ref=f5e1625]:
+        - generic [ref=f5e1626]: Indore Property Snapshot
+        - generic [ref=f5e1628]:
+          - generic [ref=f5e1630]:
+            - text: Magicbricks is an online platform where real estate trade is taking place in a much faster and newer manner. We not just help you with finding the ideal real estate, but also ensure that your buying journey is as smooth as it can be. We understand that while buying or renting a property, there are a lot of factors to be taken into consideration, like the locality, preferred area, budget, amenities, and a lot more. Magicbricks is the destination w....
+            - link "Read more" [ref=f5e1631] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - list [ref=f5e1632]:
+            - listitem [ref=f5e1633]:
+              - link "626+ Low Budget Flats in Indore" [ref=f5e1634] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1635]: 626+
+                - generic [ref=f5e1636]: Low Budget Flats
+                - generic [ref=f5e1637]: in Indore
+            - listitem [ref=f5e1638]:
+              - link "4014+ Properties for Sale in Indore" [ref=f5e1639] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1640]: 4014+
+                - generic [ref=f5e1641]: Properties for Sale
+                - generic [ref=f5e1642]: in Indore
+            - listitem [ref=f5e1643]:
+              - link "100+ Residential Property Agents in Indore" [ref=f5e1644] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1645]: 100+
+                - generic [ref=f5e1646]: Residential Property
+                - generic [ref=f5e1647]: Agents in Indore
+            - listitem [ref=f5e1648]:
+              - link "241+ Residential Projects in Indore" [ref=f5e1649] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [ref=f5e1650]: 241+
+                - generic [ref=f5e1651]: Residential Projects
+                - generic [ref=f5e1652]: in Indore
+    - link "Post your Property for Free List it on Magicbricks and get genuine leads Post Property FREE" [ref=f5e1656] [cursor=pointer]:
+      - /url: javascript:void(0);
+      - generic [ref=f5e1657]:
+        - generic [ref=f5e1658]: Post your Property for Free
+        - generic [ref=f5e1659]: List it on Magicbricks and get genuine leads
+      - generic [ref=f5e1660]:
+        - text: Post Property
+        - generic [ref=f5e1661]: FREE
+    - generic [ref=f5e1664]:
+      - generic [ref=f5e1665]: Property Options in Indore
+      - generic [ref=f5e1667]:
+        - list [ref=f5e1668]:
+          - listitem [ref=f5e1669]:
+            - link "Buy" [ref=f5e1670] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f5e1671]:
+            - link "Rent" [ref=f5e1672] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - generic [ref=f5e1674]:
+          - button "Next slide" [ref=f5e1675] [cursor=pointer]:
+            - link [ref=f5e1676]:
+              - /url: javascript:void(0)
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0)
+          - generic [ref=f5e1678]:
+            - group "1 / 12" [ref=f5e1679]:
+              - generic [ref=f5e1680]: Popular Residential Searches
+              - list [ref=f5e1681]:
+                - listitem [ref=f5e1682]:
+                  - link "Property for Sale in Indore" [ref=f5e1683] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1684]:
+                  - link "Flats in Indore" [ref=f5e1685] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-indore-for-sale-pppfs
+                - listitem [ref=f5e1686]:
+                  - link "Studio Apartments in Indore" [ref=f5e1687] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/studio-apartment-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1688]:
+                  - link "Resale House in Indore" [ref=f5e1689] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/resale-house-in-indore-pppfs
+                - listitem [ref=f5e1690]:
+                  - link "House for Sale in Indore" [ref=f5e1691] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1692]:
+                  - link "Villas for Sale in Indore" [ref=f5e1693] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/villa-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1694]:
+                  - link "Penthouse in Indore" [ref=f5e1695] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/penthouse-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1696]:
+                  - link "Ready To Move Flats in Indore" [ref=f5e1697] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/ready-to-move-flats-in-indore-pppfs
+                - listitem [ref=f5e1698]:
+                  - link "Resale Flats in Indore" [ref=f5e1699] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/resale-flats-in-indore-pppfs
+            - group "2 / 12" [ref=f5e1700]:
+              - generic [ref=f5e1701]: Popular BHK Searches
+              - list [ref=f5e1702]:
+                - listitem [ref=f5e1703]:
+                  - link "1 BHK Flats in Indore" [ref=f5e1704] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/1-bhk-flats-in-indore-for-sale-pppfs
+                - listitem [ref=f5e1705]:
+                  - link "2 BHK Flats in Indore" [ref=f5e1706] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/2-bhk-flats-in-indore-for-sale-pppfs
+                - listitem [ref=f5e1707]:
+                  - link "3 BHK Flats in Indore" [ref=f5e1708] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/3-bhk-flats-in-indore-for-sale-pppfs
+                - listitem [ref=f5e1709]:
+                  - link "4 BHK Flats in Indore" [ref=f5e1710] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/4-bhk-flats-in-indore-for-sale-pppfs
+                - listitem [ref=f5e1711]:
+                  - link "1 BHK House for Sale in Indore" [ref=f5e1712] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/1-bhk-independent-house-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1713]:
+                  - link "2 BHK House for Sale in Indore" [ref=f5e1714] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/2-bhk-independent-house-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1715]:
+                  - link "3 BHK House for Sale in Indore" [ref=f5e1716] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/3-bhk-independent-house-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1717]:
+                  - link "4 BHK House for Sale in Indore" [ref=f5e1718] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/4-bhk-independent-house-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1719]:
+                  - link "2 BHK Villa for Sale in Indore" [ref=f5e1720] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/2-bhk-villa-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1721]:
+                  - link "3 BHK Villa for Sale in Indore" [ref=f5e1722] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/3-bhk-villa-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1723]:
+                  - link "4 BHK Villa for Sale in Indore" [ref=f5e1724] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/4-bhk-villa-for-sale-in-indore-pppfs
+            - group "3 / 12" [ref=f5e1725]:
+              - generic [ref=f5e1726]: Popular Flat Searches
+              - list [ref=f5e1727]:
+                - listitem [ref=f5e1728]:
+                  - link "Flats for Sale in Vijay Nagar" [ref=f5e1729] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-vijay-nagar-indore-for-sale-pppfs
+                - listitem [ref=f5e1730]:
+                  - link "Flats for Sale in Airport Road" [ref=f5e1731] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-airport-road-indore-for-sale-pppfs
+                - listitem [ref=f5e1732]:
+                  - link "Flats for Sale in Manorama Ganj" [ref=f5e1733] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-manorama-ganj-indore-for-sale-pppfs
+                - listitem [ref=f5e1734]:
+                  - link "Flats for Sale in Vaishali Nagar" [ref=f5e1735] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-vaishali-nagar-indore-for-sale-pppfs
+                - listitem [ref=f5e1736]:
+                  - link "Flats for Sale in South Tukoganj" [ref=f5e1737] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-tukoganj-indore-for-sale-pppfs
+                - listitem [ref=f5e1738]:
+                  - link "Flats for Sale in Khandwa Road" [ref=f5e1739] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-khandwa-road-indore-for-sale-pppfs
+                - listitem [ref=f5e1740]:
+                  - link "Flats for Sale in Bicholi Mardana" [ref=f5e1741] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-bicholi-mardana-indore-for-sale-pppfs
+                - listitem [ref=f5e1742]:
+                  - link "Flats for Sale in Indore Bypass Road" [ref=f5e1743] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-indore-bypass-road-indore-for-sale-pppfs
+                - listitem [ref=f5e1744]:
+                  - link "Flats for Sale in Mahalaxmi Nagar" [ref=f5e1745] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-mahalaxmi-nagar-indore-for-sale-pppfs
+                - listitem [ref=f5e1746]:
+                  - link "Flats for Sale in Super Corridor" [ref=f5e1747] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-super-corridor-indore-for-sale-pppfs
+            - group "4 / 12" [ref=f5e1748]:
+              - generic [ref=f5e1749]: Popular House Searches
+              - list [ref=f5e1750]:
+                - listitem [ref=f5e1751]:
+                  - link "House for Sale in Vijay Nagar" [ref=f5e1752] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-vijay-nagar-indore-pppfs
+                - listitem [ref=f5e1753]:
+                  - link "House for Sale in Airport Road" [ref=f5e1754] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-airport-road-indore-pppfs
+                - listitem [ref=f5e1755]:
+                  - link "House for Sale in Sudama Nagar" [ref=f5e1756] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-sudama-nagar-indore-pppfs
+                - listitem [ref=f5e1757]:
+                  - link "House for Sale in Tilak Nagar" [ref=f5e1758] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-tilak-nagar-indore-pppfs
+                - listitem [ref=f5e1759]:
+                  - link "House for Sale in Sangam Nagar" [ref=f5e1760] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-sangam-nagar-indore-pppfs
+                - listitem [ref=f5e1761]:
+                  - link "House for Sale in Vidya Nagar" [ref=f5e1762] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-vidya-nagar-indore-pppfs
+                - listitem [ref=f5e1763]:
+                  - link "House for Sale in Indore Bypass Road" [ref=f5e1764] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-indore-bypass-road-indore-pppfs
+                - listitem [ref=f5e1765]:
+                  - link "House for Sale in Panchwati Colony" [ref=f5e1766] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-panchwati-colony-indore-pppfs
+                - listitem [ref=f5e1767]:
+                  - link "House for Sale in Nipania" [ref=f5e1768] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-nipania-indore-pppfs
+                - listitem [ref=f5e1769]:
+                  - link "House for Sale in Kanadia Road Savindnagar" [ref=f5e1770] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-for-sale-in-kanadia-road-savindnagar-indore-pppfs
+            - group "5 / 12" [ref=f5e1771]:
+              - generic [ref=f5e1772]: Popular Property Searches
+              - list [ref=f5e1773]:
+                - listitem [ref=f5e1774]:
+                  - link "Property for Sale in Super Corridor" [ref=f5e1775] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-super-corridor-indore-pppfs
+                - listitem [ref=f5e1776]:
+                  - link "Property for Sale in Vijay Nagar" [ref=f5e1777] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-vijay-nagar-indore-pppfs
+                - listitem [ref=f5e1778]:
+                  - link "Property for Sale in Pithampur" [ref=f5e1779] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-pitampur-indore-pppfs
+                - listitem [ref=f5e1780]:
+                  - link "Property for Sale in Airport Road" [ref=f5e1781] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-airport-road-indore-pppfs
+                - listitem [ref=f5e1782]:
+                  - link "Property for Sale in Sangam Nagar" [ref=f5e1783] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-sangam-nagar-indore-pppfs
+                - listitem [ref=f5e1784]:
+                  - link "Property for Sale in Pipliyahana" [ref=f5e1785] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-pipaliyahana-indore-pppfs
+                - listitem [ref=f5e1786]:
+                  - link "Property for Sale in Kalani Nagar" [ref=f5e1787] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-kalani-nagar-indore-pppfs
+                - listitem [ref=f5e1788]:
+                  - link "Property for Sale in Khandwa Road" [ref=f5e1789] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-khandwa-road-indore-pppfs
+                - listitem [ref=f5e1790]:
+                  - link "Property for Sale in Gumasta Nagar" [ref=f5e1791] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-gumasta-nagar-indore-pppfs
+                - listitem [ref=f5e1792]:
+                  - link "Property for Sale in Nipania" [ref=f5e1793] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-in-nipania-indore-pppfs
+            - group "6 / 12" [ref=f5e1794]:
+              - generic [ref=f5e1795]: Popular Plot Searches
+              - list [ref=f5e1796]:
+                - listitem [ref=f5e1797]:
+                  - link "Plots for Sale in Super Corridor" [ref=f5e1798] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-super-corridor-indore-pppfs
+                - listitem [ref=f5e1799]:
+                  - link "Plots for Sale in Nipania" [ref=f5e1800] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-nipania-indore-pppfs
+                - listitem [ref=f5e1801]:
+                  - link "Plots for Sale in Indore Bypass Road" [ref=f5e1802] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-indore-bypass-road-indore-pppfs
+                - listitem [ref=f5e1803]:
+                  - link "Plots for Sale in Vijay Nagar" [ref=f5e1804] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-vijay-nagar-indore-pppfs
+                - listitem [ref=f5e1805]:
+                  - link "Plots for Sale in Khandwa Road" [ref=f5e1806] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-khandwa-road-indore-pppfs
+                - listitem [ref=f5e1807]:
+                  - link "Plots for Sale in Hare Krishna Vihar" [ref=f5e1808] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-hare-krishna-vihar-indore-pppfs
+                - listitem [ref=f5e1809]:
+                  - link "Plots for Sale in Mahalaxmi Nagar" [ref=f5e1810] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-mahalaxmi-nagar-indore-pppfs
+                - listitem [ref=f5e1811]:
+                  - link "Plots for Sale in Ujjain Road Pologround Industrial Estate" [ref=f5e1812] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-ujjain-road-pologround-industrial-estate-indore-pppfs
+                - listitem [ref=f5e1813]:
+                  - link "Plots for Sale in Panchwati Colony" [ref=f5e1814] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-panchwati-colony-indore-pppfs
+                - listitem [ref=f5e1815]:
+                  - link "Plots for Sale in Bicholi Mardana" [ref=f5e1816] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-for-sale-in-bicholi-mardana-indore-pppfs
+            - group "7 / 12" [ref=f5e1817]:
+              - generic [ref=f5e1818]: Popular Commercial Searches
+              - list [ref=f5e1819]:
+                - listitem [ref=f5e1820]:
+                  - link "Commercial Property for Sale in Indore" [ref=f5e1821] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1822]:
+                  - link "Office Space for Sale in Indore" [ref=f5e1823] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/office-space-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1824]:
+                  - link "Commercial Land for Sale in Indore" [ref=f5e1825] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-land-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1826]:
+                  - link "Shops for Sale in Indore" [ref=f5e1827] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/shops-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1828]:
+                  - link "Showroom for Sale in Indore" [ref=f5e1829] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/showroom-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1830]:
+                  - link "Agricultural Land for Sale in Indore" [ref=f5e1831] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/agricultural-land-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1832]:
+                  - link "Farm House for Sale in Indore" [ref=f5e1833] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/farm-house-for-sale-in-indore-pppfs
+                - listitem [ref=f5e1834]:
+                  - link "Industrial Land for Sale in Indore" [ref=f5e1835] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/industrial-land-for-sale-in-indore-pppfs
+            - group "8 / 12" [ref=f5e1836]:
+              - generic [ref=f5e1837]: Popular Commercial Locality
+              - list [ref=f5e1838]:
+                - listitem [ref=f5e1839]:
+                  - link "Commercial Property in Vijay Nagar" [ref=f5e1840] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-vijay-nagar-indore-pppfs
+                - listitem [ref=f5e1841]:
+                  - link "Commercial Property in MR 10" [ref=f5e1842] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-mr-10-indore-pppfs
+                - listitem [ref=f5e1843]:
+                  - link "Commercial Property in AB Road" [ref=f5e1844] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-ab-road-indore-pppfs
+                - listitem [ref=f5e1845]:
+                  - link "Commercial Property in Super Corridor" [ref=f5e1846] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-super-corridor-indore-pppfs
+                - listitem [ref=f5e1847]:
+                  - link "Commercial Property in Eastern Ring Road" [ref=f5e1848] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-eastern-ring-road-indore-pppfs
+                - listitem [ref=f5e1849]:
+                  - link "Commercial Property in MR 11" [ref=f5e1850] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-mr-11-indore-pppfs
+                - listitem [ref=f5e1851]:
+                  - link "Commercial Property in Nipania" [ref=f5e1852] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-nipania-indore-pppfs
+                - listitem [ref=f5e1853]:
+                  - link "Commercial Property in Mahatma Gandhi Road" [ref=f5e1854] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-mahatma-gandhi-road-indore-pppfs
+                - listitem [ref=f5e1855]:
+                  - link "Commercial Property in Chhota Bangarda" [ref=f5e1856] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-chhota-bangarda-indore-pppfs
+                - listitem [ref=f5e1857]:
+                  - link "Commercial Property in Rajwada" [ref=f5e1858] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/commercial-property-for-sale-in-rajwada-indore-pppfs
+            - group "9 / 12" [ref=f5e1859]:
+              - generic [ref=f5e1860]: Popular Luxury Searches
+              - list [ref=f5e1861]:
+                - listitem [ref=f5e1862]:
+                  - link "Luxury Apartments in Indore" [ref=f5e1863] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/luxury-apartments-in-indore-pppfs
+                - listitem [ref=f5e1864]:
+                  - link "Luxury Houses in Indore" [ref=f5e1865] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/luxury-houses-in-indore-for-sale-pppfs
+                - listitem [ref=f5e1866]:
+                  - link "Luxury Villas in Indore" [ref=f5e1867] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/luxury-villas-in-indore-for-sale-pppfs
+                - listitem [ref=f5e1868]:
+                  - link "Luxury Bungalows in Indore" [ref=f5e1869] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/luxury-bungalows-in-indore-for-sale-pppfs
+            - group "10 / 12" [ref=f5e1870]:
+              - generic [ref=f5e1871]: Property Near Me
+              - list [ref=f5e1872]:
+                - listitem [ref=f5e1873]:
+                  - link "Flats for sale near me" [ref=f5e1874] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-for-sale-near-me
+                - listitem [ref=f5e1875]:
+                  - link "Houses for sale near me" [ref=f5e1876] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/houses-for-sale-near-me
+                - listitem [ref=f5e1877]:
+                  - link "Plots for sale near me" [ref=f5e1878] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/plots-for-sale-near-me
+                - listitem [ref=f5e1879]:
+                  - link "Villa for sale near me" [ref=f5e1880] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/villa-for-sale-near-me
+                - listitem [ref=f5e1881]:
+                  - link "Property for sale near me" [ref=f5e1882] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-for-sale-near-me
+            - group "11 / 12" [ref=f5e1883]:
+              - generic [ref=f5e1884]: Real Estate India
+              - list [ref=f5e1885]:
+                - listitem [ref=f5e1886]:
+                  - link "House in India" [ref=f5e1887] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/independent-house-in-india-pppfs
+                - listitem [ref=f5e1888]:
+                  - link "Apartment in India" [ref=f5e1889] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/apartments-in-india-pppfs
+                - listitem [ref=f5e1890]:
+                  - link "Villas in India" [ref=f5e1891] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/villa-in-india-pppfs
+                - listitem [ref=f5e1892]:
+                  - link "Pent House in India" [ref=f5e1893] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/penthouse-in-india-pppfs
+                - listitem [ref=f5e1894]:
+                  - link "Land in India" [ref=f5e1895] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/residential-plots-land-in-india-pppfs
+                - listitem [ref=f5e1896]:
+                  - link "Property in India" [ref=f5e1897] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/property-in-india-pppfs
+                - listitem [ref=f5e1898]:
+                  - link "Flats in India" [ref=f5e1899] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/flats-in-india-pppfs
+                - listitem [ref=f5e1900]:
+                  - link "Agriculture Land in India" [ref=f5e1901] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/agricultural-land-in-india-pppfs
+                - listitem [ref=f5e1902]:
+                  - link "Farm House in India" [ref=f5e1903] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/farm-house-in-india-pppfs
+            - group "12 / 12" [ref=f5e1904]:
+              - generic [ref=f5e1905]: New Project Searches
+              - list [ref=f5e1906]:
+                - listitem [ref=f5e1907]:
+                  - link "New Projects in Vijay Nagar" [ref=f5e1908] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-vijay-nagar-in-indore
+                - listitem [ref=f5e1909]:
+                  - link "New Projects in Airport Road" [ref=f5e1910] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-airport-road-in-indore
+                - listitem [ref=f5e1911]:
+                  - link "New Projects in Manorama Ganj" [ref=f5e1912] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-manorama-ganj-in-indore
+                - listitem [ref=f5e1913]:
+                  - link "New Projects in Vaishali Nagar" [ref=f5e1914] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-vaishali-nagar-in-indore
+                - listitem [ref=f5e1915]:
+                  - link "New Projects in South Tukoganj" [ref=f5e1916] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-tukoganj-in-indore
+                - listitem [ref=f5e1917]:
+                  - link "New Projects in Khandwa Road" [ref=f5e1918] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-khandwa-road-in-indore
+                - listitem [ref=f5e1919]:
+                  - link "New Projects in Bicholi Mardana" [ref=f5e1920] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-bicholi-mardana-in-indore
+                - listitem [ref=f5e1921]:
+                  - link "New Projects in Indore Bypass Road" [ref=f5e1922] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-indore-bypass-road-in-indore
+                - listitem [ref=f5e1923]:
+                  - link "New Projects in Mahalaxmi Nagar" [ref=f5e1924] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-mahalaxmi-nagar-in-indore
+                - listitem [ref=f5e1925]:
+                  - link "New Projects in Super Corridor" [ref=f5e1926] [cursor=pointer]:
+                    - /url: https://www.magicbricks.com/new-projects-super-corridor-in-indore
+    - generic [ref=f5e1929]:
+      - generic [ref=f5e1930]: New Projects in Indore
+      - generic [ref=f5e1932]:
+        - list [ref=f5e1933]:
+          - listitem [ref=f5e1934]:
+            - link "Mahalakshmi Nagar" [ref=f5e1935] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f5e1936]:
+            - link "By Pass Road" [ref=f5e1937] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f5e1938]:
+            - link "Nipania" [ref=f5e1939] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f5e1940]:
+            - link "Piplya Kumar" [ref=f5e1941] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f5e1942]:
+            - link "Bicholi Mardana" [ref=f5e1943] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f5e1944]:
+            - link "A B Road" [ref=f5e1945] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f5e1946]:
+            - link "Khandwa Road" [ref=f5e1947] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - list [ref=f5e1950]:
+          - listitem [ref=f5e1951]:
+            - link "Nariman Point Indore" [ref=f5e1952] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/nariman-point-mahalakshmi-nagar-indore-pdpid-4d4235303338393432
+          - listitem [ref=f5e1953]:
+            - link "Space Park" [ref=f5e1954] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/space-park-mahalakshmi-nagar-indore-pdpid-4d4235313032363337
+          - listitem [ref=f5e1955]:
+            - link "Mahalaxmi Nagar" [ref=f5e1956] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/mahalaxmi-nagar-mahalakshmi-nagar-indore-pdpid-4d4235303030323833
+  - generic [ref=f5e1959]:
+    - generic [ref=f5e1960]: Recommended for You
+    - generic [ref=f5e1962]:
+      - generic [ref=f5e1963]:
+        - generic [ref=f5e1964]:
+          - generic [ref=f5e1965]: Top Blogs
+          - generic [ref=f5e1966]:
+            - list [ref=f5e1967]:
+              - group "1 / 14" [ref=f5e1968]:
+                - link "Govt Portal" [ref=f5e1969] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "2 / 14" [ref=f5e1970]:
+                - link "Celebrity Homes" [ref=f5e1971] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "3 / 14" [ref=f5e1972]:
+                - link "Home Decor" [ref=f5e1973] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "4 / 14" [ref=f5e1974]:
+                - link "Visual Stories" [ref=f5e1975] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "5 / 14" [ref=f5e1976]:
+                - link "Land Records" [ref=f5e1977] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "6 / 14" [ref=f5e1978]:
+                - link "Housing Schemes" [ref=f5e1979] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "7 / 14" [ref=f5e1980]:
+                - link "RERA" [ref=f5e1981] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "8 / 14" [ref=f5e1982]:
+                - link "Stamp Duty" [ref=f5e1983] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "9 / 14" [ref=f5e1984]:
+                - link "Home Loan" [ref=f5e1985] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "10 / 14" [ref=f5e1986]:
+                - link "PMAY" [ref=f5e1987] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "11 / 14" [ref=f5e1988]:
+                - link "Metro Projects" [ref=f5e1989] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "12 / 14" [ref=f5e1990]:
+                - link "Interior Visual Stories" [ref=f5e1991] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "13 / 14" [ref=f5e1992]:
+                - link "Circle Rates" [ref=f5e1993] [cursor=pointer]:
+                  - /url: javascript:void(0);
+              - group "14 / 14" [ref=f5e1994]:
+                - link "Property Tax" [ref=f5e1995] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - button "Next slide" [ref=f5e1996] [cursor=pointer]:
+              - link:
+                - /url: javascript:void(0);
+            - button "Previous slide" [disabled]:
+              - link [disabled]:
+                - /url: javascript:void(0);
+        - list [ref=f5e1999]:
+          - listitem [ref=f5e2000]:
+            - link "Land Record Search by Name" [ref=f5e2001] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/land-record-search-by-name/140305.html
+          - listitem [ref=f5e2002]:
+            - link "IGRS Rajasthan" [ref=f5e2003] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/igrs-rajasthan-e-panjiyan/125659.html
+          - listitem [ref=f5e2004]:
+            - link "IGRS Jharkhand" [ref=f5e2005] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/igrs-jharkhand/126398.html
+          - listitem [ref=f5e2006]:
+            - link "MPIGR" [ref=f5e2007] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/process-for-online-registration-of-property-on-igrs-madhya-pradesh-mp/121205.html
+          - listitem [ref=f5e2008]:
+            - link "TNREGINET" [ref=f5e2009] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/tnreginet-guideline-value-tamil-nadu/124876.html
+          - listitem [ref=f5e2010]:
+            - link "TSMDC" [ref=f5e2011] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/ssmms-tsmdc-sand-booking/125134.html
+          - listitem [ref=f5e2012]:
+            - link "EPFO UAN Login" [ref=f5e2013] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/uan-login-epfo/128381.html
+          - listitem [ref=f5e2014]:
+            - link "IGR Maharashtra" [ref=f5e2015] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/your-guide-to-igr-maharashtra/121204.html
+          - listitem [ref=f5e2016]:
+            - link "IGRS Telangana" [ref=f5e2017] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/igrs-telangana/125133.html
+          - listitem [ref=f5e2018]:
+            - link "IGRS Bihar" [ref=f5e2019] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/igrs-bihar-property-registration/125555.html
+          - listitem [ref=f5e2020]:
+            - link "IGRSUP" [ref=f5e2021] [cursor=pointer]:
+              - /url: https://www.magicbricks.com/blog/igrsup-uttar-pradesh/125754.html
+      - generic [ref=f5e2023]:
+        - generic [ref=f5e2024]: Area Calculator
+        - generic [ref=f5e2025]:
+          - list [ref=f5e2026]:
+            - group "1 / 32" [ref=f5e2027]:
+              - link "Square Feet to Square Meter" [ref=f5e2028] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-feet-to-square-meter-pppfa
+            - group "2 / 32" [ref=f5e2029]:
+              - link "Square Meter to Square Feet" [ref=f5e2030] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-meter-to-square-feet-pppfa
+            - group "3 / 32" [ref=f5e2031]:
+              - link "Hectare to Acre" [ref=f5e2032] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/hectare-to-acre-pppfa
+            - group "4 / 32" [ref=f5e2033]:
+              - link "Square Feet to Square Yards" [ref=f5e2034] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-feet-to-square-yard-pppfa
+            - group "5 / 32" [ref=f5e2035]:
+              - link "Acre to Square Feet" [ref=f5e2036] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/acre-to-square-feet-pppfa
+            - group "6 / 32" [ref=f5e2037]:
+              - link "Square Meter to Feet" [ref=f5e2038] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-meter-to-square-feet-pppfa
+            - group "7 / 32" [ref=f5e2039]:
+              - link "Hectare to Feet" [ref=f5e2040] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/hectare-to-square-feet-pppfa
+            - group "8 / 32" [ref=f5e2041]:
+              - link "Cent to Square Feet" [ref=f5e2042] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/cent-to-square-feet-pppfa
+            - group "9 / 32" [ref=f5e2043]:
+              - link "Hectare to Square Feet" [ref=f5e2044] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/hectare-to-square-feet-pppfa
+            - group "10 / 32" [ref=f5e2045]:
+              - link "Square Feet to Square Yards" [ref=f5e2046] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-feet-to-square-yard-pppfa
+            - group "11 / 32" [ref=f5e2047]:
+              - link "Acre to Hectare" [ref=f5e2048] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/acre-to-hectare-pppfa
+            - group "12 / 32" [ref=f5e2049]:
+              - link "Cent to Square Feet" [ref=f5e2050] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/cent-to-square-feet-pppfa
+            - group "13 / 32" [ref=f5e2051]:
+              - link "Square Feet to Gaj" [ref=f5e2052] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-feet-to-gaj-pppfa
+            - group "14 / 32" [ref=f5e2053]:
+              - link "Acre to Square Meter" [ref=f5e2054] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/acre-to-square-meter-pppfa
+            - group "15 / 32" [ref=f5e2055]:
+              - link "Hectare to Bigha" [ref=f5e2056] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/hectare-to-bigha-pppfa
+            - group "16 / 32" [ref=f5e2057]:
+              - link "Acre to Bigha" [ref=f5e2058] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/acre-to-bigha-pppfa
+            - group "17 / 32" [ref=f5e2059]:
+              - link "Square Yard to Square Meter" [ref=f5e2060] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-yard-to-square-meter-pppfa
+            - group "18 / 32" [ref=f5e2061]:
+              - link "Square Meter to Square Yard" [ref=f5e2062] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-meter-to-square-yard-pppfa
+            - group "19 / 32" [ref=f5e2063]:
+              - link "Acre to Square Yard" [ref=f5e2064] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/acre-to-square-yard-pppfa
+            - group "20 / 32" [ref=f5e2065]:
+              - link "Bigha to Square Feet" [ref=f5e2066] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/bigha-to-square-feet-pppfa
+            - group "21 / 32" [ref=f5e2067]:
+              - link "Bigha to Acre" [ref=f5e2068] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/bigha-to-acre-pppfa
+            - group "22 / 32" [ref=f5e2069]:
+              - link "Bigha to Biswa" [ref=f5e2070] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/bigha-to-biswa-pppfa
+            - group "23 / 32" [ref=f5e2071]:
+              - link "Bigha to Hectare" [ref=f5e2072] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/bigha-to-hectare-pppfa
+            - group "24 / 32" [ref=f5e2073]:
+              - link "Bigha to Gaj" [ref=f5e2074] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/bigha-to-gaj-pppfa
+            - group "25 / 32" [ref=f5e2075]:
+              - link "Katha to Square Feet" [ref=f5e2076] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/katha-to-square-feet-pppfa
+            - group "26 / 32" [ref=f5e2077]:
+              - link "Biswa to Square Feet" [ref=f5e2078] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/biswa-to-square-feet-pppfa
+            - group "27 / 32" [ref=f5e2079]:
+              - link "Meter to Feet" [ref=f5e2080] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/meter-to-feet-pppfa
+            - group "28 / 32" [ref=f5e2081]:
+              - link "Feet to Meter" [ref=f5e2082] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/feet-to-meter-pppfa
+            - group "29 / 32" [ref=f5e2083]:
+              - link "Inches to CM" [ref=f5e2084] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/inches-to-cm-pppfa
+            - group "30 / 32" [ref=f5e2085]:
+              - link "MM to Inches" [ref=f5e2086] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/mm-to-inches-pppfa
+            - group "31 / 32" [ref=f5e2087]:
+              - link "CM to Feet" [ref=f5e2088] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/cm-to-feet-pppfa
+            - group "32 / 32" [ref=f5e2089]:
+              - link "Square Feet to Square Yards" [ref=f5e2090] [cursor=pointer]:
+                - /url: https://www.magicbricks.com/square-feet-to-square-yard-pppfa
+          - button "Next slide" [ref=f5e2091] [cursor=pointer]:
+            - link:
+              - /url: javascript:void(0);
+          - button "Previous slide" [disabled]:
+            - link [disabled]:
+              - /url: javascript:void(0);
+  - contentinfo [ref=f5e2092]:
+    - generic [ref=f5e2094]:
+      - generic [ref=f5e2095]:
+        - generic [ref=f5e2096]: About Magicbricks
+        - generic [ref=f5e2097]:
+          - generic [ref=f5e2098]: Magicbricks, India's leading real estate ecosystem, brings together everything consumers need to navigate their real estate journey with confidence. With 2M+ property listings and trusted market intelligence, we help consumers discover, evaluate and make informed property decisions.From property search and locality insights to AI-powered valuation through PropWorth, home loans, interiors and other home services, Magicbricks offers an integrated suite of solutions that supports consumers at every stage of their real estate journey.Trusted by millions. Powered by technology. Built on 20+ years of real estate expertise.
+          - text: Read more
+        - generic [ref=f5e2099]: More from our Network
+        - list [ref=f5e2100]:
+          - listitem [ref=f5e2101]:
+            - link "Times Now" [ref=f5e2102] [cursor=pointer]:
+              - /url: https://www.timesnownews.com/
+          - listitem [ref=f5e2103]:
+            - link "ET Now" [ref=f5e2104] [cursor=pointer]:
+              - /url: https://www.etnownews.com/
+        - list [ref=f5e2105]:
+          - listitem [ref=f5e2106]:
+            - link [ref=f5e2107] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.timesgroup.magicbricks&referrer=utm_source=MobileAppBanner
+          - listitem [ref=f5e2108]:
+            - link [ref=f5e2109] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/magicbricks/id486328406?ls=1&mt=8&referrer=utm_source=MobileAppBanner
+          - listitem [ref=f5e2110]:
+            - link "Facebook" [ref=f5e2111] [cursor=pointer]:
+              - /url: https://www.facebook.com/magicbricks
+          - listitem [ref=f5e2112]:
+            - link "Twitter" [ref=f5e2113] [cursor=pointer]:
+              - /url: https://twitter.com/magicbricks
+          - listitem [ref=f5e2114]:
+            - link "Linkedin" [ref=f5e2115] [cursor=pointer]:
+              - /url: https://in.linkedin.com/company/magicbricks
+          - listitem [ref=f5e2116]:
+            - link "youtube MBTV" [ref=f5e2117] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/magicbricksvideo
+          - listitem [ref=f5e2118]:
+            - link "Instagram" [ref=f5e2119] [cursor=pointer]:
+              - /url: https://www.instagram.com/magicbricks_official/
+      - generic [ref=f5e2120]:
+        - generic [ref=f5e2121]: Properties in India
+        - generic [ref=f5e2122]:
+          - link "Property in New Delhi" [ref=f5e2123] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-new-delhi-pppfs
+          - link "Property in Mumbai" [ref=f5e2124] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-mumbai-pppfs
+          - link "Property in Chennai" [ref=f5e2125] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-chennai-pppfs
+          - link "Property in Pune" [ref=f5e2126] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-pune-pppfs
+          - link "Property in Noida" [ref=f5e2127] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-noida-pppfs
+          - link "Property in Gurgaon" [ref=f5e2128] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-gurgaon-pppfs
+          - link "Property in Bangalore" [ref=f5e2129] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-bangalore-pppfs
+          - link "Property in Ahmedabad" [ref=f5e2130] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/property-for-sale-in-ahmedabad-pppfs
+        - generic [ref=f5e2131]: New Projects in India
+        - generic [ref=f5e2132]:
+          - link "New Projects in New Delhi" [ref=f5e2133] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-New-Delhi
+          - link "New Projects in Mumbai" [ref=f5e2134] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-Mumbai
+          - link "New Projects in Chennai" [ref=f5e2135] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-Chennai
+          - link "New Projects in Pune" [ref=f5e2136] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-Pune
+          - link "New Projects in Noida" [ref=f5e2137] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-Noida
+          - link "New Projects in Gurgaon" [ref=f5e2138] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-Gurgaon
+          - link "New Projects in Bangalore" [ref=f5e2139] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-Bangalore
+          - link "New Projects in Ahmedabad" [ref=f5e2140] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/new-projects-Ahmedabad
+        - generic [ref=f5e2141]: Property Services
+        - generic [ref=f5e2142]:
+          - link "Home Loan" [ref=f5e2143] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/homeloan/home?inc=homeloan_footer_property_services_home_loan_link
+          - link "Home Interior" [ref=f5e2144] [cursor=pointer]:
+            - /url: https://www.magicbricks.com/home-interior/
+    - list [ref=f5e2147]:
+      - listitem [ref=f5e2148]:
+        - link "Sitemap" [ref=f5e2149] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/sitemap.html
+      - listitem [ref=f5e2150]:
+        - link "Terms & Conditions" [ref=f5e2151] [cursor=pointer]:
+          - /url: https://property.magicbricks.com/terms/terms.html
+      - listitem [ref=f5e2152]:
+        - link "Privacy Policy" [ref=f5e2153] [cursor=pointer]:
+          - /url: https://property.magicbricks.com/terms/privacy-policy.html
+      - listitem [ref=f5e2154]:
+        - link "Whistle Blower Policy" [ref=f5e2155] [cursor=pointer]:
+          - /url: https://property.magicbricks.com/terms/whistle-blower-policy.html
+      - listitem [ref=f5e2156]:
+        - link "Blog" [ref=f5e2157] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/blog/
+      - listitem [ref=f5e2158]:
+        - link "Careers" [ref=f5e2159] [cursor=pointer]:
+          - /url: https://magicbricks.com/careers/
+      - listitem [ref=f5e2160]:
+        - link "Testimonials" [ref=f5e2161] [cursor=pointer]:
+          - /url: https://property.magicbricks.com/testimonials/testimonials.htm
+      - listitem [ref=f5e2162]:
+        - link "Unsubscribe" [ref=f5e2163] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/mbutility/unSubEmail
+      - listitem [ref=f5e2164]:
+        - link "Help Center" [ref=f5e2165] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/help/
+      - listitem [ref=f5e2166]:
+        - link "Sales Enquiry" [ref=f5e2167] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/contactUs
+      - listitem [ref=f5e2168]:
+        - link "Buy Services" [ref=f5e2169] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/advertise-with-us
+      - listitem [ref=f5e2170]:
+        - link "News" [ref=f5e2171] [cursor=pointer]:
+          - /url: https://www.magicbricks.com/news/
+    - generic [ref=f5e2172]: "Disclaimer: Magicbricks Realty Services Limited is only an intermediary offering its platform to advertise properties of Seller for a Customer/Buyer/User coming on its Website and is not and cannot be a party to or privy to or control in any manner any transactions between the Seller and the Customer/Buyer/User. All the offers and discounts on this Website have been extended by Read more"
+    - generic [ref=f5e2174]: All trademarks, logos and names are properties of their respective owners. All Rights Reserved. © Copyright 2026 Magicbricks Realty Services Limited.
+```
+
+# Test source
+
+```ts
+  1  | const { BasePage } = require('./BasePage');
+  2  | 
+  3  | class HomePage extends BasePage {
+  4  |   constructor(page) {
+  5  |     super(page);
+  6  |     this.searchInput = page.getByPlaceholder(/area|locality|project|builder|city/i).first();
+  7  |     this.logo = page.locator('a[href="/"], a[href*="magicbricks.com"]').first();
+  8  |     this.buyLink = page.getByText(/^Buy$/).first();
+  9  |     this.rentLink = page.getByText(/^Rent$/).first();
+  10 |     this.homeLoanSection = page.getByText(/Home Loan/i).first();
+  11 |     this.propertyCards = page.getByText(/View Details/i);
+  12 |   }
+  13 | 
+  14 |   async open() {
+  15 |     await this.goto('/');
+  16 |     await this.dismissPopups();
+  17 |   }
+  18 | 
+  19 |   async search(term) {
+  20 |     await this.searchInput.click();
+  21 |     await this.searchInput.fill(term);
+  22 |     await this.searchInput.press('Enter');
+  23 |   }
+  24 | 
+  25 |   // header city selector (shows current city, e.g. "Bangalore")
+  26 |   get citySelector() {
+  27 |     return this.page.locator('header, .mb-header, #header')
+  28 |       .getByText(/bangalore|bengaluru/i).first();
+  29 |   }
+  30 | 
+  31 |   async selectCity(city) {
+  32 |     await this.citySelector.click();
+  33 |     const option = this.page.getByText(new RegExp(`^${city}$`, 'i')).first();
+  34 |     await option.waitFor({ state: 'visible' });
+  35 |     await option.click();
+  36 |     await this.page.waitForLoadState('domcontentloaded');
+  37 |     await this.dismissPopups();
+  38 |   }
+  39 | 
+  40 |   async chooseTab(name) {
+  41 |     await this.page.getByText(new RegExp(`^${name}$`)).first().click();
+  42 |   }
+  43 | 
+  44 |   async addLocality(text) {
+  45 |     const box = this.page.getByPlaceholder(/add more|area|locality/i).first();
+> 46 |     await box.click();
+     |               ^ TimeoutError: locator.click: Timeout 15000ms exceeded.
+  47 |     await box.pressSequentially(text, { delay: 100 });
+  48 |     const suggestion = this.page.getByText(new RegExp(text, 'i')).last();
+  49 |     await suggestion.waitFor({ state: 'visible' });
+  50 |     await suggestion.click();
+  51 |   }
+  52 | 
+  53 |   async selectBudget(amount) {
+  54 |     await this.page.getByText(/^budget$/i).first().click();
+  55 |     const label = amount.toLocaleString('en-IN');           // 15,000
+  56 |     await this.page.getByText(new RegExp(`(₹\\s*)?${label}$`)).first().click();
+  57 |   }
+  58 | 
+  59 |   async clickSearch() {
+  60 |     await this.page.getByRole('button', { name: /^search$/i })
+  61 |       .or(this.page.getByText(/^Search$/)).first().click();
+  62 |   }
+  63 | }
+  64 | 
+  65 | module.exports = { HomePage };
+```
