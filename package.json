@@ -1,0 +1,24 @@
+{
+  "name": "magicbricks-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "smoke": "playwright test --grep @smoke",
+    "smoke:headed": "playwright test --grep @smoke --headed",
+    "smoke:deploy": "playwright test -c playwright.smoke.config.js",
+    "smoke:deploy:desktop": "playwright test -c playwright.smoke.config.js --project=desktop",
+    "codegen": "playwright codegen https://www.magicbricks.com",
+    "report": "playwright show-report reports/html",
+    "ui": "playwright test --ui",
+    "ui:smoke": "playwright test --ui --grep @smoke",
+    "ui:signup": "playwright test tests/signup/signup.spec.js --ui",
+    "suite:ui": "playwright test -c playwright.ui.config.js",
+    "suite:ui:headed": "playwright test -c playwright.ui.config.js --headed"
+  },
+  
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5"
+  }
+}

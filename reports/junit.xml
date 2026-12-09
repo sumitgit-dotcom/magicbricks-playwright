@@ -1,0 +1,28 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="177.87973499999998">
+<testsuite name="post-deploy.spec.js" timestamp="2026-12-09T07:42:43.207Z" hostname="desktop" tests="2" failures="0" skipped="0" time="207.809" errors="0">
+<testcase name="Post-deployment smoke @smoke › Home page is up" classname="post-deploy.spec.js" time="98.279">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\post-deploy-Post-deployment-smoke-smoke-Home-page-is-up-desktop\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\post-deploy-Post-deployment-smoke-smoke-Home-page-is-up-desktop\error-context.md]]
+
+[[ATTACHMENT|..\test-results\post-deploy-Post-deployment-smoke-smoke-Home-page-is-up-desktop\video.webm]]
+
+[[ATTACHMENT|..\test-results\post-deploy-Post-deployment-smoke-smoke-Home-page-is-up-desktop\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Post-deployment smoke @smoke › key internal links are not broken" classname="post-deploy.spec.js" time="109.53">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\post-deploy-Post-deploymen-e6c96-ternal-links-are-not-broken-desktop\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\post-deploy-Post-deploymen-e6c96-ternal-links-are-not-broken-desktop\error-context.md]]
+
+[[ATTACHMENT|..\test-results\post-deploy-Post-deploymen-e6c96-ternal-links-are-not-broken-desktop\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

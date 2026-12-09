@@ -1,0 +1,31 @@
+name: Post-deploy smoke
+on:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: Environment URL
+        required: true
+        default: https://www.magicbricks.com
+  repository_dispatch:
+    types: [deployment-complete]
+  deployment_status:
+
+jobs:
+  smoke:
+    if: github.event_name != 'deployment_status' || github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run smoke:deploy
+        env:
+          BASE_URL: ${{ github.event.inputs.base_url || github.event.client_payload.url || 'https://www.magicbricks.com' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-report
+          path: reports/
