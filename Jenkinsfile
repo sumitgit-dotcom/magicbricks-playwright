@@ -1,7 +1,7 @@
 pipeline {
   agent any
 
-  tools { nodejs 'NodeJS-20' }   // name from Manage Jenkins > Tools
+  tools { nodejs 'nodejs' }   // name from Manage Jenkins > Tools
 
   options {
     timestamps()
