@@ -1,0 +1,6 @@
+{
+  "rent": [
+    { "city": "Indore", "locality": "Nipania", "budget": 15000 },
+    { "city": "Bangalore", "locality": "Whitefield", "budget": 25000 }
+  ]
+}

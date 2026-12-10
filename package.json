@@ -14,7 +14,10 @@
     "ui:smoke": "playwright test --ui --grep @smoke",
     "ui:signup": "playwright test tests/signup/signup.spec.js --ui",
     "suite:ui": "playwright test -c playwright.ui.config.js",
-    "suite:ui:headed": "playwright test -c playwright.ui.config.js --headed"
+    "suite:ui:headed": "playwright test -c playwright.ui.config.js --headed",
+    "regression": "playwright test -c playwright.regression.config.js",
+"regression:headed": "playwright test -c playwright.regression.config.js --headed --project=desktop",
+"regression:rent": "playwright test -c playwright.regression.config.js rent-search"
   },
   
   "devDependencies": {

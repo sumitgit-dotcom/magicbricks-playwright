@@ -11,7 +11,7 @@ pipeline {
 
   parameters {
     string(name: 'BASE_URL', defaultValue: 'https://www.magicbricks.com', description: 'Site under test')
-    choice(name: 'SUITE', choices: ['smoke:deploy', 'suite:ui', 'test'], description: 'npm script to run')
+    choice(name: 'SUITE', choices: ['smoke:deploy', 'regression', 'suite:ui', 'test'], description: 'npm script to run')
   }
 
   environment {
