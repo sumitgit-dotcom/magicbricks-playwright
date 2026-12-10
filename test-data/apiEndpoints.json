@@ -1,0 +1,7 @@
+{
+  "pages": [
+    { "name": "Search suggest", "method": "GET", "path": "/your/endpoint?q=nipania",
+  "status": 200, "contentType": "json", "jsonKeys": ["key1"] }
+  ],
+  "apis": []
+}

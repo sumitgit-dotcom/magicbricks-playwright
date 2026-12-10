@@ -17,7 +17,10 @@
     "suite:ui:headed": "playwright test -c playwright.ui.config.js --headed",
     "regression": "playwright test -c playwright.regression.config.js",
 "regression:headed": "playwright test -c playwright.regression.config.js --headed --project=desktop",
-"regression:rent": "playwright test -c playwright.regression.config.js rent-search"
+"regression:rent": "playwright test -c playwright.regression.config.js rent-search",
+
+"api": "playwright test -c playwright.api.config.js",
+"api:pages": "playwright test -c playwright.api.config.js pages.api"
   },
   
   "devDependencies": {
